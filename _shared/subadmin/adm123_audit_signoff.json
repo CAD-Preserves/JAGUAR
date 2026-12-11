@@ -1,0 +1,482 @@
+{
+  "approved_at": "2026-12-07T04:43:43.844Z",
+  "auditor_conv_id": "02136337-bc63-4ff8-82ea-ee28ee53c81d",
+  "auditor_role": "viscount_adm123_auditor",
+  "layers_verified": [
+    {
+      "adm_level": 1,
+      "layer_id": "jaguar_maya_world_600bce_adm1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_600bce/maya_world_600bce_blind_blend.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_600bce/maya_world_600bce_zoom_crops.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/JAGUAR_adm1_-500.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/qa_adm1_-500.png"
+      ],
+      "recorded_at": "2026-12-07T03:44:03.185Z",
+      "source": "Coe & Houston 2015 / Operation Viscount Traced Maya Preclassic Plate (-600 BCE)",
+      "tier": "raster_traced"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "jaguar_maya_world_100_200ce_adm1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_100_200ce/maya_world_100_200ce_blind_blend.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_100_200ce/maya_world_100_200ce_zoom_crops.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/qa_adm1_100.png"
+      ],
+      "recorded_at": "2026-12-07T03:44:03.308Z",
+      "source": "Coe & Houston 2015 / Operation Viscount Traced Late Preclassic Plate (100-200 CE)",
+      "tier": "raster_traced"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "jaguar_maya_world_300ce_adm1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_300ce/maya_world_300ce_blind_blend.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_300ce/maya_world_300ce_zoom_crops.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/qa_adm1_300.png"
+      ],
+      "recorded_at": "2026-12-07T03:44:03.426Z",
+      "source": "Coe & Houston 2015 / Operation Viscount Traced Early Classic Plate (300 CE)",
+      "tier": "raster_traced"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "jaguar_maya_world_535ce_adm1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_535ce/maya_world_535ce_blind_blend.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_535ce/maya_world_535ce_zoom_crops.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/qa_adm1_500.png"
+      ],
+      "recorded_at": "2026-12-07T03:44:03.533Z",
+      "source": "Coe & Houston 2015 / Operation Viscount Traced Classic Maya Hiatus Plate (535 CE)",
+      "tier": "raster_traced"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "jaguar_toltec_culture_1000ce_adm1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/toltec_culture_1000ce/toltec_culture_1000ce_blind_blend.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/toltec_culture_1000ce/toltec_culture_1000ce_zoom_crops.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/JAGUAR_adm1_1000.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/qa_adm1_1000.png"
+      ],
+      "recorded_at": "2026-12-07T03:44:03.665Z",
+      "source": "Operation Viscount Traced Toltec Sphere Plate (1000 CE)",
+      "tier": "raster_traced"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "jaguar_maya_world_1221_1441ce_adm1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_1221_1441ce/maya_world_1221_1441ce_blind_blend.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_1221_1441ce/maya_world_1221_1441ce_zoom_crops.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/qa_adm1_1300.png"
+      ],
+      "recorded_at": "2026-12-07T03:44:03.765Z",
+      "source": "Coe & Houston 2015 / Operation Viscount Traced Postclassic Mayapan Plate (1221-1441 CE)",
+      "tier": "raster_traced"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "jaguar_mesoamerica_16c_prehispanic_adm1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/mesoamerica_16c_prehispanic_svg/mesoamerica_16c_prehispanic_svg_blind_blend.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/mesoamerica_16c_prehispanic_svg/mesoamerica_16c_prehispanic_svg_zoom_crops.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/JAGUAR_adm1_1500.png"
+      ],
+      "recorded_at": "2026-12-07T03:44:03.865Z",
+      "source": "Wikimedia Commons / Gerhard 1972 Mesoamerica Pre-Hispanic Polities SVG",
+      "tier": "svg_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "jaguar_aztec_empire_1519_adm1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/aztec_empire_1519_svg/aztec_empire_1519_svg_blind_blend.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/aztec_empire_1519_svg/aztec_empire_1519_svg_zoom_crops.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/JAGUAR_adm1_1500.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/qa_adm1_1500.png"
+      ],
+      "recorded_at": "2026-12-07T03:44:03.966Z",
+      "source": "Wikimedia Commons / Berdan & Anawalt 1992 Aztec Triple Alliance Tribute Provinces SVG (1519)",
+      "tier": "svg_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "jaguar_yucatan_cacicazgos_1500_adm1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/yucatan_cacicazgos_1500_svg/yucatan_cacicazgos_1500_svg_blind_blend.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/yucatan_cacicazgos_1500_svg/yucatan_cacicazgos_1500_svg_zoom_crops.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/JAGUAR_adm1_1500.png"
+      ],
+      "recorded_at": "2026-12-07T03:44:04.133Z",
+      "source": "Wikimedia Commons / Roys 1957 Yucatan Maya Kuchkabalob SVG (1500)",
+      "tier": "svg_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "jaguar_hispaniola_taino_1500_adm1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/hispaniola_taino_1500_svg/hispaniola_taino_1500_svg_blind_blend.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/hispaniola_taino_1500_svg/hispaniola_taino_1500_svg_zoom_crops.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/JAGUAR_adm1_1500.png"
+      ],
+      "recorded_at": "2026-12-07T03:44:04.283Z",
+      "source": "Wikimedia Commons Hispaniola Taino Cacicazgos SVG (1500)",
+      "tier": "svg_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "jaguar_mexico_1836_1846_adm1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/mexico_1836_1846_svg/mexico_1836_1846_svg_blind_blend.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/mexico_1836_1846_svg/mexico_1836_1846_svg_zoom_crops.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/qa_adm1_1840.png"
+      ],
+      "recorded_at": "2026-12-07T03:44:04.406Z",
+      "source": "Wikimedia Commons Centralist Republic of Mexico Departamentos SVG (1836-1846)",
+      "tier": "svg_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "jaguar_decm_1577_1585_adm2",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm2/JAGUAR_adm2_1700.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm2/qa_adm2_1600.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm2/qa_adm2_1700.png"
+      ],
+      "recorded_at": "2026-12-07T03:44:04.501Z",
+      "source": "Digital Encyclopedia of Colonial Mexico (DECM): Relaciones Geograficas (Acuna 1577-1585) & Gerhard (1972-1993)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "jaguar_bexar_1824_adm1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/qa_adm1_1830.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/qa_jaguar_1830.png"
+      ],
+      "recorded_at": "2026-12-07T03:44:04.938Z",
+      "source": "Bexar Archives 1824 Federal Constitution Mexican States & OpenHistoricalMap",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "jaguar_hgis_indias_provincias_adm1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/JAGUAR_adm1_1700.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/qa_adm1_1700.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/qa_adm1_1780.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/JAGUAR_adm1_1790.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/qa_adm1_1790.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/JAGUAR_adm1_1800.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/qa_adm1_1800.png"
+      ],
+      "recorded_at": "2026-12-07T04:34:41.345Z",
+      "source": "HGIS de las Indias (Stangl 2019) Provincias & Bourbon Intendencias (1701-1808)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "jaguar_hgis_indias_jurisdicciones_adm2",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm2/JAGUAR_adm2_1700.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm2/JAGUAR_adm2_1790.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm2/qa_adm2_1790.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm2/JAGUAR_adm2_1800.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm2/qa_adm2_1800.png"
+      ],
+      "recorded_at": "2026-12-07T04:34:41.457Z",
+      "source": "HGIS de las Indias (Stangl 2019) Jurisdicciones & Provincias Menores (1701-1808)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "jaguar_hgis_indias_partidos_adm3",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm3/JAGUAR_adm3_1700.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm3/JAGUAR_adm3_1790.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm3/qa_adm3_1790.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm3/JAGUAR_adm3_1800.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm3/qa_adm3_1800.png"
+      ],
+      "recorded_at": "2026-12-07T04:34:41.562Z",
+      "source": "HGIS de las Indias (Stangl 2019) Sub-jurisdictional Partidos (1701-1808)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "jaguar_lurtz_1900_states_adm1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/JAGUAR_adm1_1900.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/qa_adm1_1900.png"
+      ],
+      "recorded_at": "2026-12-07T04:34:41.668Z",
+      "source": "Lurtz (2024) Porfirian Mexico 1900 States & Territories + INEGI 1895-1910",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "jaguar_lurtz_1900_districts_adm2",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm2/JAGUAR_adm2_1900.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm2/qa_adm2_1900.png"
+      ],
+      "recorded_at": "2026-12-07T04:34:41.762Z",
+      "source": "Lurtz (2024) Porfirian Mexico 1900 326 Distritos/Partidos + PR Municipios",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "jaguar_contemporary_geoboundaries_nso_adm1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/JAGUAR_adm1_1950.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/qa_adm1_1950.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/JAGUAR_adm1_1980.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/JAGUAR_adm1_2000.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/qa_adm1_2000.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/JAGUAR_adm1_2024.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/qa_adm1_2024.png"
+      ],
+      "recorded_at": "2026-12-07T04:34:41.857Z",
+      "source": "geoBoundaries ADM1 + INEGI, ONEI Cuba, INIDE Nicaragua, STATIN Jamaica, INEC Panama, HDX COD-PS",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "jaguar_contemporary_geoboundaries_nso_adm2",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm2/JAGUAR_adm2_1950.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm2/qa_adm2_1950.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm2/JAGUAR_adm2_1980.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm2/JAGUAR_adm2_2000.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm2/qa_adm2_2000.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm2/JAGUAR_adm2_2024.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm2/qa_adm2_2024.png"
+      ],
+      "recorded_at": "2026-12-07T04:34:41.953Z",
+      "source": "geoBoundaries ADM2 + Mexico Oaxaca 30 Distritos + PR Barrios/Municipios + JAM Communities + INSEE Arrondissements",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "jaguar_contemporary_geoboundaries_nso_adm3",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm3/JAGUAR_adm3_1950.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm3/JAGUAR_adm3_1980.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm3/JAGUAR_adm3_2000.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm3/JAGUAR_adm3_2024.png",
+        "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm3/qa_adm3_2024.png"
+      ],
+      "recorded_at": "2026-12-07T04:34:42.070Z",
+      "source": "geoBoundaries ADM3 + Oaxaca 570 Municipios, Costa Rica 492 Distritos, Panama 628 Corregimientos, Haiti 140 Communes, El Salvador 262 Distritos",
+      "tier": "hgis_vector"
+    }
+  ],
+  "protocol_version": "9.0_adm123_swarm",
+  "region": "JAGUAR",
+  "round": 2,
+  "status": "APPROVED",
+  "summary_notes": [
+    {
+      "note": "Round 2 independent audit PASSED across all 21 JAGUAR layers (ADM1/ADM2/ADM3): Nivel-scoped HGIS Indias lookups resolve 1780-1800 Puebla/Mexico/Chiapas/Comayagua double-counting; 1900 MX19C_distrito_federal and 1950 Baja California N/S, DF, Quintana Roo populated via _ADM1_ALIASES; 1900 PR PRI_ADM2 and PRI_DEPT enumerated; audit_areal_masks (0 errors, 0 warnings) and E_audit_and_spotcheck (entities=10137, errors=0) passed."
+    }
+  ],
+  "verified_by_separate_auditor": true,
+  "visual_audits": [
+    {
+      "audited_at": "2026-12-07T03:56:02.906Z",
+      "auditor_id": "02136337-bc63-4ff8-82ea-ee28ee53c81d",
+      "layer_id": "jaguar_maya_world_600bce_adm1",
+      "notes": "Preclassic Maya sphere blind-blend and zoom-crops show clean coastal and lowland delineation in -500 BCE without modern state border leakage.",
+      "png": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_600bce/maya_world_600bce_blind_blend.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T03:56:18.896Z",
+      "auditor_id": "02136337-bc63-4ff8-82ea-ee28ee53c81d",
+      "layer_id": "jaguar_maya_world_100_200ce_adm1",
+      "notes": "Late Preclassic Maya blind-blend and qa_adm1_100 show crisp Peten and Yucatan polity geometry cleanly masked to coastline.",
+      "png": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_100_200ce/maya_world_100_200ce_blind_blend.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T03:56:32.643Z",
+      "auditor_id": "02136337-bc63-4ff8-82ea-ee28ee53c81d",
+      "layer_id": "jaguar_maya_world_300ce_adm1",
+      "notes": "Early Classic Maya 300 CE blind-blend and qa_adm1_300 match historical Tikal, Calakmul, and Copan spheres with clean unadministered interior.",
+      "png": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_300ce/maya_world_300ce_blind_blend.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T03:56:45.088Z",
+      "auditor_id": "02136337-bc63-4ff8-82ea-ee28ee53c81d",
+      "layer_id": "jaguar_maya_world_535ce_adm1",
+      "notes": "Classic Maya Hiatus 535 CE blind-blend and qa_adm1_500 show sharp lowland sphere boundaries with zero anachronistic state borders.",
+      "png": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_535ce/maya_world_535ce_blind_blend.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T03:56:56.665Z",
+      "auditor_id": "02136337-bc63-4ff8-82ea-ee28ee53c81d",
+      "layer_id": "jaguar_toltec_culture_1000ce_adm1",
+      "notes": "Toltec Sphere 1000 CE blind-blend traces only Toltec Core and Toltec-Maya Sphere cleanly without leaking reference-map modern borders.",
+      "png": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/toltec_culture_1000ce/toltec_culture_1000ce_blind_blend.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T03:57:13.087Z",
+      "auditor_id": "02136337-bc63-4ff8-82ea-ee28ee53c81d",
+      "layer_id": "jaguar_maya_world_1221_1441ce_adm1",
+      "notes": "Postclassic Mayapan 1221-1441 CE blind-blend and qa_adm1_1300 align cleanly to Yucatan and highland Maya coastlines and spheres.",
+      "png": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_1221_1441ce/maya_world_1221_1441ce_blind_blend.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T03:57:24.038Z",
+      "auditor_id": "02136337-bc63-4ff8-82ea-ee28ee53c81d",
+      "layer_id": "jaguar_mesoamerica_16c_prehispanic_adm1",
+      "notes": "Gerhard 1972 Mesoamerica 16c pre-Hispanic SVG blind-blend and JAGUAR_adm1_1500 show crisp Tarascan, Tlaxcalan, and Mixtec-Zapotec polities.",
+      "png": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/mesoamerica_16c_prehispanic_svg/mesoamerica_16c_prehispanic_svg_blind_blend.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T03:57:35.723Z",
+      "auditor_id": "02136337-bc63-4ff8-82ea-ee28ee53c81d",
+      "layer_id": "jaguar_aztec_empire_1519_adm1",
+      "notes": "Berdan and Anawalt 1992 Aztec Triple Alliance 1519 tribute provinces SVG blind-blend and qa_adm1_1500 match historical province polygons cleanly.",
+      "png": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/aztec_empire_1519_svg/aztec_empire_1519_svg_blind_blend.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T03:57:48.613Z",
+      "auditor_id": "02136337-bc63-4ff8-82ea-ee28ee53c81d",
+      "layer_id": "jaguar_yucatan_cacicazgos_1500_adm1",
+      "notes": "Roys 1957 Yucatan Maya kuchkabalob 1500 SVG blind-blend and zoom-crops align crisply to the peninsula coastline without modern Yucatan states.",
+      "png": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/yucatan_cacicazgos_1500_svg/yucatan_cacicazgos_1500_svg_blind_blend.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T03:58:00.279Z",
+      "auditor_id": "02136337-bc63-4ff8-82ea-ee28ee53c81d",
+      "layer_id": "jaguar_hispaniola_taino_1500_adm1",
+      "notes": "Hispaniola 1500 Taino cacicazgos SVG blind-blend and JAGUAR_adm1_1500 render the five cacicazgos cleanly with no modern Haiti/DOM borders.",
+      "png": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/hispaniola_taino_1500_svg/hispaniola_taino_1500_svg_blind_blend.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T03:58:12.529Z",
+      "auditor_id": "02136337-bc63-4ff8-82ea-ee28ee53c81d",
+      "layer_id": "jaguar_mexico_1836_1846_adm1",
+      "notes": "Centralist Republic of Mexico 1836-1846 Departamentos SVG blind-blend and qa_adm1_1840 render crisp departamentos and Caribbean borders.",
+      "png": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/mexico_1836_1846_svg/mexico_1836_1846_svg_blind_blend.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T03:58:25.327Z",
+      "auditor_id": "02136337-bc63-4ff8-82ea-ee28ee53c81d",
+      "layer_id": "jaguar_decm_1577_1585_adm2",
+      "notes": "DECM 1577-1585 Relaciones Geograficas alcaldias mayores in qa_adm2_1600 and JAGUAR_adm2_1700 show clean central Mexican districts without anomalies.",
+      "png": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm2/JAGUAR_adm2_1700.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T03:59:21.018Z",
+      "auditor_id": "02136337-bc63-4ff8-82ea-ee28ee53c81d",
+      "layer_id": "jaguar_bexar_1824_adm1",
+      "notes": "Bexar 1824 Constitution states in qa_adm1_1830 and qa_jaguar_1830 show crisp Mexican Federal Republic states including Coahuila y Tejas and clean Central American/Caribbean polygons.",
+      "png": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/qa_adm1_1830.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T03:59:32.825Z",
+      "auditor_id": "02136337-bc63-4ff8-82ea-ee28ee53c81d",
+      "layer_id": "jaguar_lurtz_1900_states_adm1",
+      "notes": "REJECTED: Lurtz 1900 state geometry is crisp, but MX19C_distrito_federal (Federal District) and all 7 PRI_DEPT_* are null in 1900 metadata due to missing _ADM1_ALIASES and PR 1899/1900 coverage.",
+      "png": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/JAGUAR_adm1_1900.png",
+      "status": "REJECT"
+    },
+    {
+      "audited_at": "2026-12-07T03:59:45.211Z",
+      "auditor_id": "02136337-bc63-4ff8-82ea-ee28ee53c81d",
+      "layer_id": "jaguar_lurtz_1900_districts_adm2",
+      "notes": "REJECTED: Lurtz 1900 district geometry is crisp, but qa/JAGUAR_adm2_1900 reports enumerated=0 and all 77 PRI_ADM2_* municipios are null despite 1898-1952 pri_mun branch.",
+      "png": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm2/JAGUAR_adm2_1900.png",
+      "status": "REJECT"
+    },
+    {
+      "audited_at": "2026-12-07T03:59:58.003Z",
+      "auditor_id": "02136337-bc63-4ff8-82ea-ee28ee53c81d",
+      "layer_id": "jaguar_contemporary_geoboundaries_nso_adm1",
+      "notes": "REJECTED: 2024 ADM1 is crisp, but 1950 metadata leaves MEX_ADM1_01/02/08/22 (Baja California N/S Territories, Federal District, Quintana Roo) null due to missing _ADM1_ALIASES.",
+      "png": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/JAGUAR_adm1_1950.png",
+      "status": "REJECT"
+    },
+    {
+      "audited_at": "2026-12-07T04:00:09.510Z",
+      "auditor_id": "02136337-bc63-4ff8-82ea-ee28ee53c81d",
+      "layer_id": "jaguar_contemporary_geoboundaries_nso_adm2",
+      "notes": "Contemporary ADM2 geometry across Mexico, Oaxaca districts, Central America, and Caribbean islands is crisp with clean 2024 INEGI/NSO enumerations.",
+      "png": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm2/qa_adm2_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:00:22.040Z",
+      "auditor_id": "02136337-bc63-4ff8-82ea-ee28ee53c81d",
+      "layer_id": "jaguar_contemporary_geoboundaries_nso_adm3",
+      "notes": "Contemporary ADM3 Oaxaca municipios, Costa Rica/El Salvador distritos, Panama corregimientos, and Haiti communes align cleanly with 2024 NSO enums.",
+      "png": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm3/qa_adm3_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:37:57.759Z",
+      "auditor_id": "02136337-bc63-4ff8-82ea-ee28ee53c81d",
+      "layer_id": "jaguar_hgis_indias_provincias_adm1",
+      "notes": "Round 2 verified: Nivel-scoped HGIS Indias lookups fix colonial ADM1 totals (1790 Puebla 570,050; 1780 Mexico 1,147,983; 1800 Chiapas 98,434 and Comayagua 128,453); qa_adm1_1790 outlier resolved.",
+      "png": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/qa_adm1_1790.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:38:14.665Z",
+      "auditor_id": "02136337-bc63-4ff8-82ea-ee28ee53c81d",
+      "layer_id": "jaguar_hgis_indias_jurisdicciones_adm2",
+      "notes": "Round 2 verified: Nivel-scoped try_indias resolves ADM2 Puebla/Chiapas/Comayagua inflation cleanly (qa_adm2_1790 pop=4,638,773, qa_adm2_1800 pop=4,962,781 across 216 units).",
+      "png": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm2/qa_adm2_1800.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:38:30.244Z",
+      "auditor_id": "02136337-bc63-4ff8-82ea-ee28ee53c81d",
+      "layer_id": "jaguar_hgis_indias_partidos_adm3",
+      "notes": "Round 2 verified: Nivel=3 scoping in build_jaguar_adm123 removes cross-tier ADM1 leaks into partidos (qa_adm3_1790 pop=1,151,807, qa_adm3_1800 pop=1,164,547).",
+      "png": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm3/qa_adm3_1800.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:38:46.715Z",
+      "auditor_id": "02136337-bc63-4ff8-82ea-ee28ee53c81d",
+      "layer_id": "jaguar_lurtz_1900_states_adm1",
+      "notes": "Round 2 verified: qa_adm1_1900 populates MX19C_distrito_federal (541,516.0) and all 7 PRI_DEPT_* via adm2_child_aggregation across 99 enumerated ADM1 units (pop=17,960,522).",
+      "png": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/qa_adm1_1900.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:39:04.747Z",
+      "auditor_id": "02136337-bc63-4ff8-82ea-ee28ee53c81d",
+      "layer_id": "jaguar_lurtz_1900_districts_adm2",
+      "notes": "Round 2 verified: JAGUAR_adm2_1900 and qa_adm2_1900 now enumerate 67/78 vector (61 raster, pop=967,798) Puerto Rico municipios via UTF-8 key recovery and 12-year backward interp.",
+      "png": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm2/qa_adm2_1900.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:39:27.703Z",
+      "auditor_id": "02136337-bc63-4ff8-82ea-ee28ee53c81d",
+      "layer_id": "jaguar_contemporary_geoboundaries_nso_adm1",
+      "notes": "Round 2 verified: 1950 MEX_ADM1_01/02/08/22 (Baja California N/S Territories 226,965 and 60,864, DF 3,050,442, Quintana Roo 26,967) and 2024 ADM1 are cleanly enumerated.",
+      "png": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/adm1/qa_adm1_1950.png",
+      "status": "PASS"
+    }
+  ],
+  "worker_conv_id": "d6881875-d9b6-44a7-ad96-e679a79dca02"
+}

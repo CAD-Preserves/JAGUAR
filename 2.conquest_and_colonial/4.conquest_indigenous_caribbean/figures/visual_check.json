@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Independent Read-Only @verifier (read_file)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "verified_at_gmt0": "2026-11-23T15:46:30Z",
+  "figures": [
+    {
+      "file": "conquest_indigenous_caribbean_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Equal-Area vector map of 6 early colonial Caribbean zones (1492AD-1650) with zero modern borders, clean legend, and crisp labels for La Habana, Santiago de Cuba, Yaguana Leogane, Santo Domingo, San Juan, Basseterre, and Bridgetown."
+    },
+    {
+      "file": "conquest_indigenous_caribbean_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A tracks 1492-1650 Caribbean total dipping to ~242k in 1600 before climbing to ~334k in 1650 well below the upper-left legend; Panel B 1650 densities span Spanish Jamaica (1,51) to Puerto Rico and Virgin Islands (0,07)."
+    },
+    {
+      "file": "conquest_indigenous_caribbean_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A lists 12 colonial towns from La Habana (14,2k) and Bridgetown (9,8k) down to Saint-Pierre Martinique (3,2k); Panel B fits 86 settlements on plain 1k-10k log ticks with rendered alpha = 0,62, R^2 = 0,99."
+    }
+  ]
+}

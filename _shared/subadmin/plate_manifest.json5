@@ -1,0 +1,178 @@
+{
+  region: "JAGUAR",
+  protocol: "8.0_harbinger_vlm_swarm",
+  curated_by: "ffde9aa5-e731-4514-9fcb-a6c2bb66ee05",
+  simplify_tol_deg: 0.0,
+  precedence_order: ["hgis_vector", "svg_vector", "raster_traced"],
+  plates: [
+    // --- Tier 1: Academic & Open Historical Vector HGIS ---
+    {
+      plate_id: "ohm_jaguar_boundaries",
+      acquisition_tier: "hgis_vector",
+      source_type: "OpenHistoricalMap",
+      source_path: "raw_sources/ohm_jaguar_boundaries.geojson",
+      years: [-500, -400, -300, -200, -100, 0, 100, 200, 300, 400, 500, 600, 700, 800, 900, 1000, 1100, 1200, 1300, 1400, 1500, 1600, 1700, 1800, 1900, 2026],
+      notes: "OpenHistoricalMap Mesoamerica, Central America & Caribbean historical administrative/polity boundaries (-600..2026), queried strictly with half-open intervals [start_yr, end_yr) to eliminate boundary-year duplicates."
+    },
+    {
+      plate_id: "decm_16c_mexico",
+      acquisition_tier: "hgis_vector",
+      source_type: "Academic HGIS",
+      source_path: "raw_sources/decm_16c_mexico/primarysources/DECM_Gazetteer_primarysources/New version Spring 2021",
+      years: [1200, 1300, 1400, 1500, 1600],
+      notes: "Digging into Early Colonial Mexico (DECM, Murrieta-Flores et al. 2023) 16th-century indigenous and early colonial territorial polygons."
+    },
+    {
+      plate_id: "hgis_indias_1705_1790",
+      acquisition_tier: "hgis_vector",
+      source_type: "Academic HGIS",
+      source_path: "raw_sources/hgis_indias/the_geom.gpkg",
+      years: [1700, 1710, 1720, 1730, 1740, 1750, 1760, 1770, 1780, 1790, 1800, 1810, 1820],
+      notes: "Werner Stangl HGIS de las Indias (1701-1808) Provincia, Provincia_menor, Audiencia and Fronteras layers at native lossless resolution (simplify_tol_deg=0.0)."
+    },
+    {
+      plate_id: "bexar_mexico_1824",
+      acquisition_tier: "hgis_vector",
+      source_type: "Academic HGIS",
+      source_path: "raw_sources/academic_mexico_panama/bexar_mexico_1824_regions.geojson",
+      years: [1824, 1830],
+      notes: "Bexar Constitution of 1824 First Federal Republic states and territories of Mexico, clipped cleanly to JAGUAR effective domain (0 px spillover onto CENTAUR)."
+    },
+    {
+      plate_id: "lurtz_mexico_1900",
+      acquisition_tier: "hgis_vector",
+      source_type: "Academic HGIS",
+      source_path: "raw_sources/academic_mexico_panama/lurtz_mexico_1900_states.geojson",
+      years: [1850, 1860, 1870, 1880, 1890, 1900, 1910],
+      notes: "Lurtz Porfirian Mexico 1900 state polygons with period-accurate historical merges (1849 Guerrero, 1858 Campeche, 1856-64 Nuevo Leon y Coahuila, 1869 Hidalgo/Morelos, 1884 Tepic, 1902 Quintana Roo)."
+    },
+    {
+      plate_id: "geoboundaries_jaguar_adm1_adm2",
+      acquisition_tier: "hgis_vector",
+      source_type: "geoBoundaries",
+      source_path: "raw_sources/geoboundaries",
+      years: [1821, 1890, 1900, 1920, 1950, 1980, 2000, 2020, 2026],
+      notes: "Modern ADM1/ADM2 sovereign & territorial subdivisions for Mexico (1917+), Central America, and Caribbean + Bermuda (strictly disjoint from CENTAUR and QUIPU)."
+    },
+
+    // --- Tier 2: Wikimedia Commons Curated Vector SVGs ---
+    {
+      plate_id: "mesoamerica_16c_prehispanic_svg",
+      acquisition_tier: "svg_vector",
+      source_type: "Wikimedia Commons SVG",
+      source_path: "raw_sources/plates/svg/mesoamerica_16c_prehispanic.svg",
+      preview_png: "raw_sources/plates/svg/mesoamerica_16c_prehispanic.png",
+      commons_title: "File:Mesoamérica y Centroamerica prehispanica siglo XVI.svg",
+      years: [1400, 1500],
+      notes: "Direct Tier-2 SVG extraction of Late Postclassic polities across Mesoamerica and Central America (Aztec, Tlaxcala, Metztitlan, Purepecha, Colima, Xalisco, Mixtec, Zapotec, Totonac, Huastec, Yucatan, Itza, K'iche', Kaqchikel, Cuscatlan, Nicoya, Veragua, Cueva)."
+    },
+    {
+      plate_id: "aztec_empire_1519_svg",
+      acquisition_tier: "svg_vector",
+      source_type: "Wikimedia Commons SVG",
+      source_path: "raw_sources/plates/svg/aztec_empire_1519.svg",
+      preview_png: "raw_sources/plates/svg/aztec_empire_1519.png",
+      commons_title: "File:Aztec Empire 1519 map-fr.svg",
+      years: [1500],
+      notes: "Direct Tier-2 SVG extraction of the 1519 Aztec Triple Alliance core/provinces and autonomous central Mexican enclaves (Tlaxcala, Metztitlan, Teotitlan, Yopitzinco)."
+    },
+    {
+      plate_id: "yucatan_cacicazgos_1500_svg",
+      acquisition_tier: "svg_vector",
+      source_type: "Wikimedia Commons SVG",
+      source_path: "raw_sources/plates/svg/yucatan_cacicazgos_1500.svg",
+      preview_png: "raw_sources/plates/svg/yucatan_cacicazgos_1500.png",
+      commons_title: "File:Cacicazgos mayas - es.svg",
+      years: [1450, 1500],
+      notes: "Direct Tier-2 SVG extraction of the 16 Late Postclassic Maya kuchkabalob (cacicazgos) of Yucatan (1441-1524, Ralph Roys reconstruction)."
+    },
+    {
+      plate_id: "hispaniola_taino_1500_svg",
+      acquisition_tier: "svg_vector",
+      source_type: "Wikimedia Commons SVG",
+      source_path: "raw_sources/plates/svg/hispaniola_taino_1500_clean.svg",
+      preview_png: "raw_sources/plates/svg/hispaniola_taino_1500.png",
+      commons_title: "File:Five Taino Chief and Chiefdoms.svg",
+      years: [1400, 1500],
+      notes: "Direct Tier-2 SVG extraction of the 5 Taino Cacicazgos of Hispaniola (Marien, Magua, Maguana, Jaragua, Higuey) with decorative portrait groups stripped while preserving SVG viewBox."
+    },
+    {
+      plate_id: "mexico_1836_1846_svg",
+      acquisition_tier: "svg_vector",
+      source_type: "Wikimedia Commons SVG",
+      source_path: "raw_sources/plates/svg/mexico_1836_1846.svg",
+      preview_png: "raw_sources/plates/svg/mexico_1836_1846.png",
+      commons_title: "File:División política de México (1836-1846).svg",
+      years: [1840],
+      notes: "Direct Tier-2 SVG extraction of the Siete Leyes Centralist Republic Departments of Mexico (1836-1846), replacing generic Federal/Porfirian geometries in the 1840 snapshot."
+    },
+
+    // --- Tier 3: Harbinger v3.3 Georeferenced & Segmented Historical Plates ---
+    {
+      plate_id: "maya_world_600bce",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Checked OHM, DECM, and Wikimedia Commons SVG categories: OHM holds only Uaxactun for -500/-400 and Commons Olmec/Formative SVGs (Olmec_Heartland_Overview_4.svg, Formative_Period_southern_Mesoamerica_2-es.svg) show archaeological site points only without polity borders.",
+      source_type: "Wikimedia Commons Historical Map Raster",
+      source_path: "raw_sources/plates/raster/maya_world_600bce.jpg",
+      commons_title: "File:Carte monde Maya -600 HD.jpg",
+      years: [-500, -400, -300],
+      notes: "Middle/Late Formative polities (Olmec Heartland, Monte Alban Otomangues, Mixe-Zoque, Huave, Dzibilchaltun, El Mirador, Uaxactun, Lamanai, Cahal Pech, Kaminaljuyu, Izapa-Takalik Abaj, Xinka)."
+    },
+    {
+      plate_id: "maya_world_100_200ce",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Checked OHM, DECM, and Commons SVGs: no Tier-1 HGIS or Tier-2 SVG covers Protoclassic/Early Classic Mirador, Chontal Putun, Epi-Olmec, Dzibilchaltun, Kaminaljuyu, and Highland Maya realms (0..200 CE) at sub-regional boundary level.",
+      source_type: "Wikimedia Commons Historical Map Raster",
+      source_path: "raw_sources/plates/raster/maya_world_100_200ce.jpg",
+      commons_title: "File:Carte monde Maya +100+200 HD.jpg",
+      years: [-200, -100, 0, 100, 200],
+      notes: "Protoclassic/Early Classic Mesoamerica & Maya Lowlands (Teotihuacan, Zapotec/Monte Alban, Epi-Olmec, Chontal Putun, Huave, Mirador, Dzibilchaltun, Dzul, Proto K'iche'/Mam/Chuj, Kaminaljuyu)."
+    },
+    {
+      plate_id: "maya_world_300ce",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Checked OHM and Commons SVGs: OHM only provides partial polygons for Teotihuacan, Monte Alban, Petexbatun, Uxwitza, and Mutul around 300-400 CE, while Classic_sites_1.svg is a point-site figure without Mesoamerican/Maya polity extents.",
+      source_type: "Wikimedia Commons Historical Map Raster",
+      source_path: "raw_sources/plates/raster/maya_world_300ce.jpg",
+      commons_title: "File:Carte monde Maya +300 HD.jpg",
+      years: [300, 400],
+      notes: "Early Classic Mesoamerica & Teotihuacan Entrada period (300-426 CE): Teotihuacan, Zapotecs, Zoques, Chontal Putun, Coba, Serpent/Kaanu'l, Tikal/Mutul, Dzul, Uxwitza, Gd Kanjobal, Mam, K'iche'."
+    },
+    {
+      plate_id: "maya_world_535ce",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Checked OHM and Commons SVGs: no Tier-1 HGIS or Tier-2 SVG maps the full Late Classic constellation (B'aakal/Palenque, Copan, Coba, Chontal Putun, Zoque, Serpent/Kaanu'l, Tikal/Mutul, Caracol) across 500-800 CE.",
+      source_type: "Wikimedia Commons Historical Map Raster",
+      source_path: "raw_sources/plates/raster/maya_world_535ce.jpg",
+      commons_title: "File:Carte monde Maya +535 HD.jpg",
+      years: [500, 600, 700, 800],
+      notes: "Middle/Late Classic Maya & Mesoamerican kingdoms (535-800 CE) complementing OHM Mutul, Kaanu'l Ajawlel, Petexbatun, Uxwitza, Monte Alban, and Teotihuacan."
+    },
+    {
+      plate_id: "toltec_culture_1000ce",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Checked OHM and Commons SVGs: OHM has no Early Postclassic Central Mexican Toltec polygon and Toltec_influence/Tolteca Commons categories contain only raster plates (no SVG polity map exists).",
+      source_type: "Wikimedia Commons Historical Map Raster",
+      source_path: "raw_sources/plates/raster/toltec_culture_1000ce.jpg",
+      commons_title: "File:Mapa tolteca.jpg",
+      years: [900, 1000, 1100],
+      notes: "Early Postclassic Toltec heartland (Tula-Xicocotitlan) and Chichen Itza / Toltec-Maya sphere, isolating shaded Toltec polygons and ignoring underlying modern state lines."
+    },
+    {
+      plate_id: "maya_world_1221_1441ce",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Checked OHM, DECM, and Commons SVGs: no Tier-2 SVG covers Middle Postclassic 1221-1441 CE divisions (Mayapan Cocom/Xiu/Canul/Uaymil, Itza confederation, Totonacapan, Mixtecs, Zapotecs, K'iche', Mam, Soconusco).",
+      source_type: "Wikimedia Commons Historical Map Raster",
+      source_path: "raw_sources/plates/raster/maya_world_1221_1441ce.jpg",
+      commons_title: "File:Carte monde Maya +1221+1441 HD.jpg",
+      years: [1200, 1300],
+      notes: "Middle Postclassic Mesoamerica and Mayapan confederation period (1221-1441 CE) complementing OHM Purepecha, Tetzcoco, Colhuacan, Tavasco, Itza, and DECM polities."
+    }
+  ]
+}

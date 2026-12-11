@@ -1,0 +1,203 @@
+{
+  "jurisdiction_map": {
+    "Mexico": "mexico",
+    "Clipperton Island": "mexico",
+    "Belize": "central_america",
+    "Costa Rica": "central_america",
+    "El Salvador": "central_america",
+    "Guatemala": "central_america",
+    "Honduras": "central_america",
+    "Nicaragua": "central_america",
+    "Panama": "central_america",
+    "Anguilla": "caribbean",
+    "Antigua and Barbuda": "caribbean",
+    "Aruba": "caribbean",
+    "Bajo Nuevo Bank (Petrel Is.)": "caribbean",
+    "Barbados": "caribbean",
+    "Bermuda": "caribbean",
+    "British Virgin Islands": "caribbean",
+    "Caribbean Netherlands": "caribbean",
+    "Cayman Islands": "caribbean",
+    "Cuba": "caribbean",
+    "Curaçao": "caribbean",
+    "Dominica": "caribbean",
+    "Dominican Republic": "caribbean",
+    "French Antilles": "caribbean",
+    "Grenada": "caribbean",
+    "Haiti": "caribbean",
+    "Jamaica": "caribbean",
+    "Montserrat": "caribbean",
+    "Puerto Rico": "caribbean",
+    "Saint Barthelemy": "caribbean",
+    "Saint Kitts and Nevis": "caribbean",
+    "Saint Lucia": "caribbean",
+    "Saint Martin": "caribbean",
+    "Saint Vincent and the Grenadines": "caribbean",
+    "Serranilla Bank": "caribbean",
+    "Sint Maarten": "caribbean",
+    "The Bahamas": "caribbean",
+    "Trinidad and Tobago": "caribbean",
+    "Turks and Caicos Islands": "caribbean",
+    "US Naval Base Guantanamo Bay": "caribbean",
+    "United States Virgin Islands": "caribbean"
+  },
+  "large_caribbean_islands": [
+    "cuba",
+    "hispaniola",
+    "dominican republic",
+    "haiti",
+    "jamaica",
+    "puerto rico",
+    "trinidad",
+    "trinidad and tobago",
+    "guadeloupe"
+  ],
+  "bom_phase_spans": {
+    "EF": [-1500, -1150],
+    "MF": [-1150, -650],
+    "LF": [-650, -300],
+    "TF": [-300, 150],
+    "CL": [150, 650],
+    "ET": [650, 900],
+    "LT": [900, 1150],
+    "AZ": [1150, 1521],
+    "EA": [1150, 1350],
+    "LA": [1350, 1521],
+    "LTAZI": [900, 1350],
+    "EC": [150, 450],
+    "LC": [450, 650],
+    "PC": [900, 1521],
+    "FORMATIVE": [-1500, 150],
+    "CLASSIC": [150, 650],
+    "TOLTEC": [650, 1150],
+    "AZTEC": [1150, 1521]
+  },
+  "source_registry": {
+    "famsi_witschey_brown_mayagis": {
+      "label": "Witschey & Brown Electronic Atlas of Ancient Maya Sites (FAMSI MayaGIS)",
+      "tier": "regional_monograph",
+      "url": "https://www.famsi.org/research/MayaGIS/MayaSites.kmz",
+      "citation": "Witschey, W. R. T., & Brown, C. T. (2010-2025). Electronic Atlas of Ancient Maya Sites / Atlas of the Ancient Maya World."
+    },
+    "ucsb_maya_forest_gis": {
+      "label": "UCSB Maya Forest GIS & Regional Mesoamerican Archaeological Sites",
+      "tier": "regional_monograph",
+      "url": "https://services1.arcgis.com/4TXrdeWh0RyCqPgB/arcgis/rest/services/Archaeological_Sites/FeatureServer/0",
+      "citation": "Ford, A., & MesoAmerican Research Center (UCSB). Maya Forest GIS Archaeological Sites."
+    },
+    "rcesaret_basin_of_mexico_survey": {
+      "label": "Basin of Mexico Settlement Pattern Survey (Sanders, Parsons, Santley / Ortman / Cesaretti)",
+      "tier": "regional_monograph",
+      "url": "https://github.com/rcesaret/AztecColonialDemogAnalysis",
+      "citation": "Sanders, W. T., Parsons, J. R., & Santley, R. S. (1979); Ortman, S.; Cesaretti, R. (2022-2024). Basin of Mexico Archaeological Survey GIS."
+    },
+    "decm_relaciones_geograficas_16c": {
+      "label": "Digging into Early Colonial Mexico 16th-Century Historical Gazetteer (Relaciones Geográficas & Suma de Visitas)",
+      "tier": "regional_monograph",
+      "url": "https://doi.org/10.6084/m9.figshare.12376814.v2",
+      "citation": "Murrieta-Flores, P., Jiménez-Badillo, D., et al. (2020). DECM 16th Century Gazetteer (Acuña 1984-1987; Del Paso y Troncoso 1905)."
+    },
+    "harvard_dataverse_arch_atlas": {
+      "label": "Harvard Dataverse Archaeological Atlas of Published Excavations",
+      "tier": "regional_monograph",
+      "url": "https://doi.org/10.7910/DVN/7MYVV7",
+      "citation": "Harvard Dataverse (2020). Archaeological Atlas of Published Excavations, doi:10.7910/DVN/7MYVV7."
+    },
+    "swsn_southwest_nw_mexico": {
+      "label": "Southwest Social Networks (SWSN / cyberSW) Database - Chihuahua, Sonora & US Southwest",
+      "tier": "regional_monograph",
+      "url": "https://www.cybersw.org/",
+      "citation": "Mills, B. J., Peeples, M. A., et al. (2013-2020). Southwest Social Networks Database (SWSN)."
+    },
+    "sic_inah_mexico_register": {
+      "label": "INAH / SIC México Official Zonas Arqueológicas Register",
+      "tier": "national_register",
+      "url": "https://sic.cultura.gob.mx/opendata/d/0_zona_arqueologica_directorio.json",
+      "citation": "Secretaría de Cultura / INAH México. Directorio Oficial de Zonas Arqueológicas Abiertas al Público."
+    },
+    "rmgir_mesoamerica_national_gis": {
+      "label": "Proyecto Mesoamérica RMGIR Official National Heritage GIS (Mexico INAH & Guatemala IDAEH/IGN)",
+      "tier": "national_register",
+      "url": "https://rmgir.proyectomesoamerica.org/server/rest/services/RMGIR",
+      "citation": "Proyecto de Integración y Desarrollo de Mesoamérica (RMGIR). Capas Oficiales de Zonas Arqueológicas (INAH México & Guatemala)."
+    },
+    "cadb_pitt_regional_surveys": {
+      "label": "University of Pittsburgh Comparative Archaeology Database (CADB) Regional Settlement Surveys",
+      "tier": "regional_monograph",
+      "url": "https://www.cadb.pitt.edu/",
+      "citation": "Román-Lacayo (2014, Masaya); Murillo Herrera (2011, San Ramón); Sol Castillo (2013, Upper Térraba); Palumbo (2009, Volcán Barú); de Montmollin (1989, Upper Grijalva); Ossa (2011, Sauce Veracruz)."
+    },
+    "dans_nexus1492_montecristi": {
+      "label": "DANS / ERC NEXUS1492 Montecristi Coast Archaeological Survey (Dominican Republic)",
+      "tier": "regional_monograph",
+      "url": "https://doi.org/10.17026/DANS-XYN-CU72",
+      "citation": "Herrera Malatesta, E., & Hofman, C. L. (2019). Indigenous Landscape Transformation on Northern Haytí: Montecristi Coast Database. DANS."
+    },
+    "harvard_aadr_v66": {
+      "label": "Allen Ancient DNA Resource (AADR v66.p1) Directly Dated Archaeological Sites",
+      "tier": "regional_monograph",
+      "url": "https://doi.org/10.7910/DVN/FFIDCW",
+      "citation": "Mallick, S., Micco, A., Reich, D., et al. (2024-2025). The Allen Ancient DNA Resource (AADR), Harvard Dataverse (incl. Fernandes et al. 2021 Nature Caribbean aDNA)."
+    },
+    "agol_honduras_western_maya": {
+      "label": "Western Honduras Major & Secondary Maya Archaeological Sites GIS",
+      "tier": "regional_monograph",
+      "url": "https://services3.arcgis.com/0OPQIK59PJJqLK0A/arcgis/rest/services/Major_and_Secondary_Maya_Archaeological_Sites_in_Western_Honduras/FeatureServer/0",
+      "citation": "Western Honduras Maya Archaeological Sites Geographic Compilation (National Geographic / IHAH)."
+    },
+    "philriris_caribbean_14c": {
+      "label": "Caribbean Anthropogenic Radiocarbon Database (Napolitano, DiNapoli, Fitzpatrick & Riris)",
+      "tier": "radiocarbon_db",
+      "url": "https://github.com/philriris/caribbean-14C",
+      "citation": "Napolitano, M. F., DiNapoli, R. J., Fitzpatrick, S. M., et al. (2019, Science Advances); Riris, P. (2021) caribbean-14C."
+    },
+    "svea_c14_cleaned_dedup": {
+      "label": "SVEA Baseline Radiocarbon Compilation (c14bazAAR / MesoRAD / Caribbean)",
+      "tier": "radiocarbon_db",
+      "url": "local://histmap/1.data_raw/population_c14bazAAR/c14_cleaned_dedup.csv",
+      "citation": "c14bazAAR / SVEA deduplicated global archaeological radiocarbon baseline."
+    },
+    "p3k14c_2025_mesorad": {
+      "label": "PEOPLE 3000 Global Archaeological Radiocarbon Database 2025 (incl. MesoRAD 2020 & US Frontier)",
+      "tier": "radiocarbon_db",
+      "url": "https://www.p3k14c.org/",
+      "citation": "Bird, D., Miranda, L., Vander Linden, M., et al. (2022-2025). p3k14c; Hoggarth, J. A., Ebert, C. E., et al. (2021). MesoRAD."
+    },
+    "nps_nrhp_caribbean_register": {
+      "label": "US National Park Service National Register of Historic Places (NRHP - Puerto Rico & USVI Archaeological Sites)",
+      "tier": "national_register",
+      "url": "https://www.nps.gov/subjects/nationalregister/",
+      "citation": "U.S. National Park Service. National Register of Historic Places (NRHP) Geodatabase - Audited Archaeological Sites in Puerto Rico & U.S. Virgin Islands."
+    },
+    "unesco_whc_official": {
+      "label": "UNESCO World Heritage Centre Official Inscribed Archaeological & Historic Properties",
+      "tier": "national_register",
+      "url": "https://whc.unesco.org/en/list/xml/",
+      "citation": "UNESCO World Heritage Centre. Official World Heritage List XML Geospatial Registry."
+    },
+    "centaur_bermuda_historic_parishes": {
+      "label": "Bermuda Early Colonial Surveyed Parishes & Historic Settlements (Norwood 1618-1663 / CENTAUR)",
+      "tier": "regional_monograph",
+      "url": "local://histmap/1.data_raw/population_regional/CENTAUR/_shared/sites_northern_america/config/documented_site_series.json",
+      "citation": "Norwood, R. (1618, 1663) Survey of Bermuda; Jarvis, M. (2010) In the Eye of All Trade; CENTAUR Documented Settlements."
+    },
+    "centaur_frontier_kelly_robinson": {
+      "label": "CENTAUR Northern Cross-Frontier Buffer - Kelly & Robinson Lower 48 Radiocarbon Database",
+      "tier": "radiocarbon_db",
+      "url": "https://doi.org/10.1017/aaq.2021.157",
+      "citation": "Kelly, R. L., Mackie, M. E., Robinson, E., et al. (2022). American Antiquity Lower 48 Radiocarbon Database (250 km US-Mexico Frontier Buffer)."
+    },
+    "centaur_frontier_tx_socal_c14": {
+      "label": "CENTAUR Northern Cross-Frontier Buffer - Texas RCD3 & Southern California Radiocarbon Compilations",
+      "tier": "radiocarbon_db",
+      "url": "https://www.p3k14c.org/",
+      "citation": "PEOPLE 3000 Texas RCD3 & Southern California Radiocarbon Databases (250 km US-Mexico Frontier Buffer)."
+    },
+    "centaur_frontier_documented_settlements": {
+      "label": "CENTAUR Northern Cross-Frontier Buffer - Documented Indigenous & Protohistoric Settlements",
+      "tier": "regional_monograph",
+      "url": "local://histmap/1.data_raw/population_regional/CENTAUR/_shared/sites_northern_america/config/documented_site_series.json",
+      "citation": "Operation Viscount Project CENTAUR Documented Settlements (250 km US-Mexico Frontier Buffer)."
+    }
+  }
+}

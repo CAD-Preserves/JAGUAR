@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Independent Read-Only @verifier (read_file)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "verified_at_gmt0": "2026-11-23T15:46:30Z",
+  "figures": [
+    {
+      "file": "aztec_late_postclassic_mexico_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Smooth Equal-Area vector cartography of 8 Late Post-Classic Mexican sub-regions (1200AD-1519) without modern borders, clean 3-column legend, and non-overlapping boxes for Tenochtitlan, Cholula, Angamuco Zacapu, Cempoala, and Tututepec."
+    },
+    {
+      "file": "aztec_late_postclassic_mexico_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A tracks steady 1200-1500 growth from ~1,6M to ~3,2M cleanly beneath the upper-left legend; Panel B 1500AD densities range from Basin of Mexico Triple Alliance (7,2) down to Northern Chichimeca (1) inhabitants/km^2."
+    },
+    {
+      "file": "aztec_late_postclassic_mexico_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A highlights primate Tenochtitlan (212,5k) followed by Cholula (36,8k) down to Xochimilco (23,4k) on 0-240k ticks; Panel B shows 289 settlements with crisp MathText power fit alpha = 0,86, R^2 = 0,75."
+    }
+  ]
+}

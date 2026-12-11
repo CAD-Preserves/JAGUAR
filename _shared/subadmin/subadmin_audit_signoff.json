@@ -1,0 +1,694 @@
+{
+  "aligned_plates": [
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.9687,
+      "land_water_iou": 0.9275,
+      "max_jacobian_anisotropy": 0.924,
+      "overlay_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\calib_yucatan_cacicazgos_1500_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "yucatan_cacicazgos_1500_svg",
+      "report_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\report_yucatan_cacicazgos_1500_svg.json",
+      "rms_px": 0.156,
+      "verified_at": "2026-12-03T18:30:46.585Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\report_yucatan_cacicazgos_1500_svg.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 1
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.9963,
+      "land_water_iou": 0.9485,
+      "max_jacobian_anisotropy": 0.9041,
+      "overlay_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\calib_hispaniola_taino_1500_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "hispaniola_taino_1500_svg",
+      "report_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\report_hispaniola_taino_1500_svg.json",
+      "rms_px": 0.102,
+      "verified_at": "2026-12-03T18:30:46.715Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\report_hispaniola_taino_1500_svg.json.water_params.json",
+      "worst_tile_median_px": 0,
+      "worst_tile_recall_3px": 1
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.9667,
+      "land_water_iou": 0.9589,
+      "max_jacobian_anisotropy": 1.6161,
+      "overlay_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\calib_mesoamerica_16c_prehispanic_svg.png",
+      "partition_count": 2,
+      "partition_mode": "continuous",
+      "plate_id": "mesoamerica_16c_prehispanic_svg",
+      "report_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\report_mesoamerica_16c_prehispanic_svg.json",
+      "rms_px": 0.645,
+      "verified_at": "2026-12-03T18:30:46.836Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\report_mesoamerica_16c_prehispanic_svg.json.water_params.json",
+      "worst_tile_median_px": 1.414,
+      "worst_tile_recall_3px": 0.8333
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.8915,
+      "land_water_iou": 0.8734,
+      "max_jacobian_anisotropy": 1.0238,
+      "overlay_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\calib_aztec_empire_1519_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "aztec_empire_1519_svg",
+      "report_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\report_aztec_empire_1519_svg.json",
+      "rms_px": 0.091,
+      "verified_at": "2026-12-03T18:30:46.968Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\report_aztec_empire_1519_svg.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.8933
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.933,
+      "land_water_iou": 0.976,
+      "max_jacobian_anisotropy": 1.2322,
+      "overlay_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\calib_mexico_1836_1846_svg.png",
+      "partition_count": 2,
+      "partition_mode": "auto_continuous",
+      "plate_id": "mexico_1836_1846_svg",
+      "report_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\report_mexico_1836_1846_svg.json",
+      "rms_px": 2.061,
+      "verified_at": "2026-12-03T18:30:47.095Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\report_mexico_1836_1846_svg.json.water_params.json",
+      "worst_tile_median_px": 1.414,
+      "worst_tile_recall_3px": 0.7062
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.9459,
+      "land_water_iou": 0.949,
+      "max_jacobian_anisotropy": 1.0554,
+      "overlay_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\calib_toltec_culture_1000ce.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "toltec_culture_1000ce",
+      "report_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\report_toltec_culture_1000ce.json",
+      "rms_px": 0.172,
+      "verified_at": "2026-12-03T18:30:47.214Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\report_toltec_culture_1000ce.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.8393
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.9321,
+      "land_water_iou": 0.9054,
+      "max_jacobian_anisotropy": 1.5725,
+      "overlay_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\calib_maya_world_600bce.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "maya_world_600bce",
+      "report_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\report_maya_world_600bce.json",
+      "rms_px": 1.904,
+      "verified_at": "2026-12-03T18:30:47.341Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\report_maya_world_600bce.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.9844
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.9151,
+      "land_water_iou": 0.939,
+      "max_jacobian_anisotropy": 1.0597,
+      "overlay_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\calib_maya_world_100_200ce.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "maya_world_100_200ce",
+      "report_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\report_maya_world_100_200ce.json",
+      "rms_px": 0.099,
+      "verified_at": "2026-12-03T18:30:47.467Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\report_maya_world_100_200ce.json.water_params.json",
+      "worst_tile_median_px": 0.5,
+      "worst_tile_recall_3px": 0.9683
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.9236,
+      "land_water_iou": 0.9221,
+      "max_jacobian_anisotropy": 1.054,
+      "overlay_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\calib_maya_world_300ce.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "maya_world_300ce",
+      "report_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\report_maya_world_300ce.json",
+      "rms_px": 0.129,
+      "verified_at": "2026-12-03T18:30:47.596Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\report_maya_world_300ce.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 1
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.8623,
+      "land_water_iou": 0.9094,
+      "max_jacobian_anisotropy": 1.1613,
+      "overlay_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\calib_maya_world_535ce.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "maya_world_535ce",
+      "report_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\report_maya_world_535ce.json",
+      "rms_px": 0.514,
+      "verified_at": "2026-12-03T18:30:47.743Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\report_maya_world_535ce.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.7514
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.9332,
+      "land_water_iou": 0.9321,
+      "max_jacobian_anisotropy": 1.0654,
+      "overlay_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\calib_maya_world_1221_1441ce.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "maya_world_1221_1441ce",
+      "report_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\report_maya_world_1221_1441ce.json",
+      "rms_px": 1.904,
+      "verified_at": "2026-12-03T18:30:47.884Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\report_maya_world_1221_1441ce.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.9549
+    }
+  ],
+  "approved_at": "2026-12-03T21:56:21.673Z",
+  "auditor_conv_id": "3859c178-9d33-44e9-8f58-9d68c2a73f40",
+  "auditor_role": "viscount_subadmin_auditor",
+  "inspected_blind_overlays": [
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/yucatan_cacicazgos_1500_svg/yucatan_cacicazgos_1500_svg_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/yucatan_cacicazgos_1500_svg/yucatan_cacicazgos_1500_svg_zoom_crops.png",
+      "notes": "PASS: Inspected blind_blend + zoom_crops (Zoom 1-4): all 18 Yucatan Maya cacicazgos trace SVG vectors sub-pixel cleanly with zero collapse.",
+      "plate_id": "yucatan_cacicazgos_1500_svg"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/hispaniola_taino_1500_svg/hispaniola_taino_1500_svg_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/hispaniola_taino_1500_svg/hispaniola_taino_1500_svg_zoom_crops.png",
+      "notes": "PASS: Inspected blind_blend + zoom_crops (Zoom 1-4): all 5 Taino cacicazgos of Hispaniola plus Gonave, Tortuga, and Saona align crisply to NE 10m coasts.",
+      "plate_id": "hispaniola_taino_1500_svg"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/mexico_1836_1846_svg/mexico_1836_1846_svg_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/mexico_1836_1846_svg/mexico_1836_1846_svg_zoom_crops.png",
+      "notes": "PASS: Inspected blind_blend + zoom_crops (Zoom 1-4): 23 Centralist Republic 1836-1846 departments align sub-pixel; clip strictly to JAGUAR domain (0 CENTAUR overlap).",
+      "plate_id": "mexico_1836_1846_svg"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/aztec_empire_1519_svg/aztec_empire_1519_svg_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/aztec_empire_1519_svg/aztec_empire_1519_svg_zoom_crops.png",
+      "notes": "PASS: Inspected blind_blend + zoom_crops (Zoom 1-4) + iter_1_numbered_overview: all 38 Aztec Triple Alliance provinces (incl. Xoconochco exclave and all 16 Valley of Mexico units) and 4 enclosed enclaves (Metztitlan, Tlaxcala, Teotitlan, Yopitzinco) trace cleanly; modern state lines and Tziuhcoac slivers removed.",
+      "plate_id": "aztec_empire_1519_svg"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/mesoamerica_16c_prehispanic_svg/mesoamerica_16c_prehispanic_svg_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/mesoamerica_16c_prehispanic_svg/mesoamerica_16c_prehispanic_svg_zoom_crops.png",
+      "notes": "PASS: Inspected blind_blend + zoom_crops (Zoom 1-4) + iter_1_numbered_overview: all 203 polities preserved individually with zero compound-umbrella collapses; Coatzacoalcos, Za'achila o Tehuantepec, and Mixes stripe holes fixed; Jalisco/Nicaragua/Costa Rica/Panama/Guatemala/Yucatan/NW Mexico cacicazgos trace sub-pixel cleanly.",
+      "plate_id": "mesoamerica_16c_prehispanic_svg"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/toltec_culture_1000ce/toltec_culture_1000ce_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/toltec_culture_1000ce/toltec_culture_1000ce_zoom_crops.png",
+      "notes": "PASS: Inspected blind_blend + zoom_crops (Zoom 1-4) + iter_11_numbered_overview: Toltec Core (Tula & El Cerrito, [15]) and Toltec-Maya Sphere (Chichen Itza, [10,33,34,44]) trace cleanly across modern state borders, preserving full southern Peten lobe with zero Tabasco spillover or unshaded NE tip leakage.",
+      "plate_id": "toltec_culture_1000ce"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_535ce/maya_world_535ce_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_535ce/maya_world_535ce_zoom_crops.png",
+      "notes": "PASS: Inspected blind_blend + zoom_crops (Zoom 1-4) + iter_7_numbered_overview: Grand K'iches cleanly extracted, Poqom (Kaminaljuyu/El Baul) interior holes healed, Tonina/Zone Hors empire/Tojolabales/Chuj/Gd Kanjobal/Royaume MAM/Tikal/Serpent/Dzul/Uxwitza all preserved separately with zero glyphs or E Honduras spillover.",
+      "plate_id": "maya_world_535ce"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_600bce/maya_world_600bce_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_600bce/maya_world_600bce_zoom_crops.png",
+      "notes": "PASS: Inspected blind_blend + zoom_crops + iter_10_numbered_overview + tile_2_2.png: all 21 Formative polities (Dzibilchaltun, El Mirador, Proto-Mutul, Naranjo, Kaminaljuyu, Otomangues, Olmec Sphere) clean; 222 confirmed outside Copan in unadministered Honduras.",
+      "plate_id": "maya_world_600bce"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_100_200ce/maya_world_100_200ce_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_100_200ce/maya_world_100_200ce_zoom_crops.png",
+      "notes": "PASS: Inspected blind_blend + zoom_crops (Zoom 1-4) + iter_8_numbered_overview: split Zak Tz'i'/Piedras Negras/Bejucal into 3 contiguous units (inland_exclave_count=0, ok=true), split Dzibilchaltun vs Oxkintoc, sealed Huave 252, removed floating Honduras arrow 305.",
+      "plate_id": "maya_world_100_200ce"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_1221_1441ce/maya_world_1221_1441ce_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_1221_1441ce/maya_world_1221_1441ce_zoom_crops.png",
+      "notes": "PASS: Inspected blind_blend + zoom_crops (Zoom 1-4) + iter_5_numbered_overview: all 43 units preserved cleanly (Jakalteko split from Royaume MAM, Huave 148 sealed, Chols/Lacandon, Tseltzals/Tojolabales, Chuj/Kanjobal, NE Yucatan Cocom/Chel/Xiu/Canul/Uaymil clean; trace_qa_report ok=true).",
+      "plate_id": "maya_world_1221_1441ce"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_300ce/maya_world_300ce_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_300ce/maya_world_300ce_zoom_crops.png",
+      "notes": "PASS: Inspected blind_blend + zoom_crops (Zoom 1-4) + iter_10_numbered_overview: all 28 units clean (Oaxaca split from Zoques, Chontal Coast sealed west of Huave with zero Chiapas leak, El Mirador/Serpent/Dzul/Tikal/Uxwitza/Chuj/K'iche'/Mixteques separated; trace_qa_report ok=true, feature_count=28).",
+      "plate_id": "maya_world_300ce"
+    }
+  ],
+  "inspected_overlay_pngs": [
+    {
+      "file": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/aztec_empire_1519_svg/aztec_empire_1519_svg_blind_blend.png",
+      "notes": "Aztec 1519 SVG preserves all 38 tribute provinces and 4 enclosed enclaves with zero modern state lines or sovereign collapse."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/mesoamerica_16c_prehispanic_svg/mesoamerica_16c_prehispanic_svg_blind_blend.png",
+      "notes": "Mesoamerica 16c SVG preserves 203 distinct polities including Coatzacoalcos, Za'achila, Jalisco, and Central American chiefdoms."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/toltec_culture_1000ce/toltec_culture_1000ce_blind_blend.png",
+      "notes": "Toltec 1000 CE Iter 11 isolates Tula/El Cerrito and Chichen Itza Peten lobe cleanly across modern state borders."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_1221_1441ce/maya_world_1221_1441ce_blind_blend.png",
+      "notes": "Maya 1221-1441 Iter 5 preserves 43 polities including NE Yucatan, Jakalteko, Chuj, Kanjobal, Chols/Lacandon, and Tseltzals/Tojolabales."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_300ce/maya_world_300ce_blind_blend.png",
+      "notes": "Maya 300 CE Iter 10 separates 28 units cleanly with Oaxaca split from Zoques and Chontal Coast sealed west of Huave."
+    }
+  ],
+  "inspected_visual_pngs": [
+    {
+      "file": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/qa_jaguar_-400.png",
+      "notes": "Inspected JAGUAR -400 QA PNG: 21 Formative units active (no -400 skip), Olmec/Zapotec/El Mirador/Kaminaljuyu crisp."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/qa_jaguar_1000.png",
+      "notes": "Inspected JAGUAR 1000 QA PNG: Toltec Core (Tula), Monte Alban, Toltec-Maya Sphere (with Peten lobe), and Belize polities clean."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/qa_jaguar_1300.png",
+      "notes": "Inspected JAGUAR 1300 QA PNG: 60 units across Maya Postclassic (Cocom/Chel/Xiu/Canul/Jakalteko/Chuj/Kanjobal) and DECM Purepecha/Huasteca."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/qa_jaguar_1500.png",
+      "notes": "Inspected JAGUAR 1500 QA PNG: 255 units combining 38 Aztec provinces + 4 enclaves, 18 Yucatan cacicazgos, 5 Taino cacicazgos, and 203 Mesoamerican polities."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/qa_jaguar_1790.png",
+      "notes": "Inspected JAGUAR 1790 QA PNG: 47 Stangl HGIS de las Indias intendencias and Caribbean colonies with clean density and zero CENTAUR spillover."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/qa_jaguar_1840.png",
+      "notes": "Inspected JAGUAR 1840 QA PNG: 55 units with 1836-1846 Centralist Mexican departments and Central American republics, clipped cleanly to JAGUAR."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/qa_visuals/qa_jaguar_2026.png",
+      "notes": "Inspected JAGUAR 2026 QA PNG: 252 modern ADM1/ADM2 units across Mexico, Central America, and Caribbean with zero CENTAUR or QUIPU overlap."
+    }
+  ],
+  "plate_audits": [
+    {
+      "audited_at": "2026-12-03T19:21:42.327Z",
+      "auditor_id": "f3453c33-41f3-456b-8ed8-660c8b6ff950",
+      "blind_overlay": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/yucatan_cacicazgos_1500_svg/yucatan_cacicazgos_1500_svg_blind_blend.png",
+      "iterations": 1,
+      "notes": "PASS: Inspected blind_blend + zoom_crops (Zoom 1-4): all 18 Yucatan Maya cacicazgos trace SVG vectors sub-pixel cleanly with zero collapse.",
+      "plate_id": "yucatan_cacicazgos_1500_svg",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/yucatan_cacicazgos_1500_svg/yucatan_cacicazgos_1500_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T19:21:49.771Z",
+      "auditor_id": "f3453c33-41f3-456b-8ed8-660c8b6ff950",
+      "blind_overlay": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/hispaniola_taino_1500_svg/hispaniola_taino_1500_svg_blind_blend.png",
+      "iterations": 1,
+      "notes": "PASS: Inspected blind_blend + zoom_crops (Zoom 1-4): all 5 Taino cacicazgos of Hispaniola plus Gonave, Tortuga, and Saona align crisply to NE 10m coasts.",
+      "plate_id": "hispaniola_taino_1500_svg",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/hispaniola_taino_1500_svg/hispaniola_taino_1500_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T19:22:09.037Z",
+      "auditor_id": "f3453c33-41f3-456b-8ed8-660c8b6ff950",
+      "blind_overlay": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/mexico_1836_1846_svg/mexico_1836_1846_svg_blind_blend.png",
+      "iterations": 1,
+      "notes": "PASS: Inspected blind_blend + zoom_crops (Zoom 1-4): 23 Centralist Republic 1836-1846 departments align sub-pixel; clip strictly to JAGUAR domain (0 CENTAUR overlap).",
+      "plate_id": "mexico_1836_1846_svg",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/mexico_1836_1846_svg/mexico_1836_1846_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T20:40:06.288Z",
+      "auditor_id": "3859c178-9d33-44e9-8f58-9d68c2a73f40",
+      "blind_overlay": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/aztec_empire_1519_svg/aztec_empire_1519_svg_blind_blend.png",
+      "iterations": 2,
+      "notes": "PASS: Inspected blind_blend + zoom_crops (Zoom 1-4) + iter_1_numbered_overview: all 38 Aztec Triple Alliance provinces (incl. Xoconochco exclave and all 16 Valley of Mexico units) and 4 enclosed enclaves (Metztitlan, Tlaxcala, Teotitlan, Yopitzinco) trace cleanly; modern state lines and Tziuhcoac slivers removed.",
+      "plate_id": "aztec_empire_1519_svg",
+      "pre_merge_overview": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/aztec_empire_1519_svg/seg/iter_1_numbered_overview.png",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/aztec_empire_1519_svg/aztec_empire_1519_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T20:51:49.593Z",
+      "auditor_id": "3859c178-9d33-44e9-8f58-9d68c2a73f40",
+      "blind_overlay": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/mesoamerica_16c_prehispanic_svg/mesoamerica_16c_prehispanic_svg_blind_blend.png",
+      "iterations": 2,
+      "notes": "PASS: Inspected blind_blend + zoom_crops (Zoom 1-4) + iter_1_numbered_overview: all 203 polities preserved individually with zero compound-umbrella collapses; Coatzacoalcos, Za'achila o Tehuantepec, and Mixes stripe holes fixed; Jalisco/Nicaragua/Costa Rica/Panama/Guatemala/Yucatan/NW Mexico cacicazgos trace sub-pixel cleanly.",
+      "plate_id": "mesoamerica_16c_prehispanic_svg",
+      "pre_merge_overview": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/mesoamerica_16c_prehispanic_svg/seg/iter_1_numbered_overview.png",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/mesoamerica_16c_prehispanic_svg/mesoamerica_16c_prehispanic_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T20:51:56.401Z",
+      "auditor_id": "3859c178-9d33-44e9-8f58-9d68c2a73f40",
+      "blind_overlay": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/toltec_culture_1000ce/toltec_culture_1000ce_blind_blend.png",
+      "iterations": 2,
+      "notes": "PASS: Inspected blind_blend + zoom_crops (Zoom 1-4) + iter_11_numbered_overview: Toltec Core (Tula & El Cerrito, [15]) and Toltec-Maya Sphere (Chichen Itza, [10,33,34,44]) trace cleanly across modern state borders, preserving full southern Peten lobe with zero Tabasco spillover or unshaded NE tip leakage.",
+      "plate_id": "toltec_culture_1000ce",
+      "pre_merge_overview": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/toltec_culture_1000ce/seg/iter_11_numbered_overview.png",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/toltec_culture_1000ce/toltec_culture_1000ce_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T21:20:04.407Z",
+      "auditor_id": "3859c178-9d33-44e9-8f58-9d68c2a73f40",
+      "blind_overlay": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_535ce/maya_world_535ce_blind_blend.png",
+      "iterations": 7,
+      "notes": "PASS: Inspected blind_blend + zoom_crops (Zoom 1-4) + iter_7_numbered_overview: Grand K'iches cleanly extracted, Poqom (Kaminaljuyu/El Baul) interior holes healed, Tonina/Zone Hors empire/Tojolabales/Chuj/Gd Kanjobal/Royaume MAM/Tikal/Serpent/Dzul/Uxwitza all preserved separately with zero glyphs or E Honduras spillover.",
+      "plate_id": "maya_world_535ce",
+      "pre_merge_overview": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_535ce/seg/iter_7_numbered_overview.png",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_535ce/maya_world_535ce_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T21:28:06.800Z",
+      "auditor_id": "3859c178-9d33-44e9-8f58-9d68c2a73f40",
+      "blind_overlay": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_600bce/maya_world_600bce_blind_blend.png",
+      "iterations": 10,
+      "notes": "PASS: Inspected blind_blend + zoom_crops + iter_10_numbered_overview + tile_2_2.png: all 21 Formative polities (Dzibilchaltun, El Mirador, Proto-Mutul, Naranjo, Kaminaljuyu, Otomangues, Olmec Sphere) clean; 222 confirmed outside Copan in unadministered Honduras.",
+      "plate_id": "maya_world_600bce",
+      "pre_merge_overview": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_600bce/seg/iter_10_numbered_overview.png",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_600bce/maya_world_600bce_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T21:28:06.931Z",
+      "auditor_id": "3859c178-9d33-44e9-8f58-9d68c2a73f40",
+      "blind_overlay": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_100_200ce/maya_world_100_200ce_blind_blend.png",
+      "iterations": 8,
+      "notes": "PASS: Inspected blind_blend + zoom_crops (Zoom 1-4) + iter_8_numbered_overview: split Zak Tz'i'/Piedras Negras/Bejucal into 3 contiguous units (inland_exclave_count=0, ok=true), split Dzibilchaltun vs Oxkintoc, sealed Huave 252, removed floating Honduras arrow 305.",
+      "plate_id": "maya_world_100_200ce",
+      "pre_merge_overview": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_100_200ce/seg/iter_8_numbered_overview.png",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_100_200ce/maya_world_100_200ce_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T21:28:07.081Z",
+      "auditor_id": "3859c178-9d33-44e9-8f58-9d68c2a73f40",
+      "blind_overlay": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_1221_1441ce/maya_world_1221_1441ce_blind_blend.png",
+      "iterations": 5,
+      "notes": "PASS: Inspected blind_blend + zoom_crops (Zoom 1-4) + iter_5_numbered_overview: all 43 units preserved cleanly (Jakalteko split from Royaume MAM, Huave 148 sealed, Chols/Lacandon, Tseltzals/Tojolabales, Chuj/Kanjobal, NE Yucatan Cocom/Chel/Xiu/Canul/Uaymil clean; trace_qa_report ok=true).",
+      "plate_id": "maya_world_1221_1441ce",
+      "pre_merge_overview": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_1221_1441ce/seg/iter_5_numbered_overview.png",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_1221_1441ce/maya_world_1221_1441ce_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T21:39:01.142Z",
+      "auditor_id": "3859c178-9d33-44e9-8f58-9d68c2a73f40",
+      "blind_overlay": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_300ce/maya_world_300ce_blind_blend.png",
+      "iterations": 10,
+      "notes": "PASS: Inspected blind_blend + zoom_crops (Zoom 1-4) + iter_10_numbered_overview: all 28 units clean (Oaxaca split from Zoques, Chontal Coast sealed west of Huave with zero Chiapas leak, El Mirador/Serpent/Dzul/Tikal/Uxwitza/Chuj/K'iche'/Mixteques separated; trace_qa_report ok=true, feature_count=28).",
+      "plate_id": "maya_world_300ce",
+      "pre_merge_overview": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_300ce/seg/iter_10_numbered_overview.png",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_300ce/maya_world_300ce_zoom_crops.png"
+    }
+  ],
+  "plate_manifest": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/plate_manifest.json5",
+  "region": "JAGUAR",
+  "round": 1,
+  "schema_version": "8.0_harbinger_vlm",
+  "status": "APPROVED",
+  "traced_overlays": [
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\maya_world_600bce\\maya_world_600bce_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 11,
+      "native_hr_resolution": [
+        2277,
+        1892
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 24.007,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\maya_world_600bce\\maya_world_600bce_blind_blend.png",
+      "pre_merge_overview_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\maya_world_600bce\\seg\\iter_10_numbered_overview.png",
+      "report_path": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_600bce/trace_qa_report.json",
+      "simplify_tol_deg": 0,
+      "sovereign_collapse_count": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\maya_world_600bce\\harbinger_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T21:40:19.401Z",
+      "year": -500,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\maya_world_600bce\\maya_world_600bce_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\maya_world_100_200ce\\maya_world_100_200ce_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 11,
+      "native_hr_resolution": [
+        2277,
+        1892
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 24.521,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\maya_world_100_200ce\\maya_world_100_200ce_blind_blend.png",
+      "pre_merge_overview_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\maya_world_100_200ce\\seg\\iter_8_numbered_overview.png",
+      "report_path": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_100_200ce/trace_qa_report.json",
+      "simplify_tol_deg": 0,
+      "sovereign_collapse_count": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\maya_world_100_200ce\\harbinger_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T21:40:19.533Z",
+      "year": 100,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\maya_world_100_200ce\\maya_world_100_200ce_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\maya_world_300ce\\maya_world_300ce_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 11,
+      "native_hr_resolution": [
+        2277,
+        1892
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 24.07,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\maya_world_300ce\\maya_world_300ce_blind_blend.png",
+      "pre_merge_overview_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\maya_world_300ce\\seg\\iter_10_numbered_overview.png",
+      "report_path": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_300ce/trace_qa_report.json",
+      "simplify_tol_deg": 0,
+      "sovereign_collapse_count": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\maya_world_300ce\\harbinger_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T21:40:19.666Z",
+      "year": 300,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\maya_world_300ce\\maya_world_300ce_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\maya_world_535ce\\maya_world_535ce_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 11,
+      "native_hr_resolution": [
+        2277,
+        1892
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 24.012,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\maya_world_535ce\\maya_world_535ce_blind_blend.png",
+      "pre_merge_overview_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\maya_world_535ce\\seg\\iter_7_numbered_overview.png",
+      "report_path": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_535ce/trace_qa_report.json",
+      "simplify_tol_deg": 0,
+      "sovereign_collapse_count": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\maya_world_535ce\\harbinger_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T21:40:19.779Z",
+      "year": 500,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\maya_world_535ce\\maya_world_535ce_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\toltec_culture_1000ce\\toltec_culture_1000ce_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 8,
+      "native_hr_resolution": [
+        2176,
+        1464
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 10.815,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\toltec_culture_1000ce\\toltec_culture_1000ce_blind_blend.png",
+      "pre_merge_overview_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\toltec_culture_1000ce\\seg\\iter_11_numbered_overview.png",
+      "report_path": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/toltec_culture_1000ce/trace_qa_report.json",
+      "simplify_tol_deg": 0,
+      "sovereign_collapse_count": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\toltec_culture_1000ce\\harbinger_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T21:40:19.886Z",
+      "year": 1000,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\toltec_culture_1000ce\\toltec_culture_1000ce_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\maya_world_1221_1441ce\\maya_world_1221_1441ce_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 11,
+      "native_hr_resolution": [
+        2277,
+        1892
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 23.94,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\maya_world_1221_1441ce\\maya_world_1221_1441ce_blind_blend.png",
+      "pre_merge_overview_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\maya_world_1221_1441ce\\seg\\iter_5_numbered_overview.png",
+      "report_path": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/maya_world_1221_1441ce/trace_qa_report.json",
+      "simplify_tol_deg": 0,
+      "sovereign_collapse_count": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\maya_world_1221_1441ce\\harbinger_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T21:40:20.012Z",
+      "year": 1300,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\maya_world_1221_1441ce\\maya_world_1221_1441ce_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\mesoamerica_16c_prehispanic_svg\\mesoamerica_16c_prehispanic_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 5,
+      "native_hr_resolution": [
+        2070,
+        1265
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 4.863,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\mesoamerica_16c_prehispanic_svg\\mesoamerica_16c_prehispanic_svg_blind_blend.png",
+      "pre_merge_overview_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\mesoamerica_16c_prehispanic_svg\\seg\\iter_1_numbered_overview.png",
+      "report_path": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/mesoamerica_16c_prehispanic_svg/trace_qa_report.json",
+      "simplify_tol_deg": 0,
+      "sovereign_collapse_count": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T21:40:20.167Z",
+      "year": 1500,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\mesoamerica_16c_prehispanic_svg\\mesoamerica_16c_prehispanic_svg_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\aztec_empire_1519_svg\\aztec_empire_1519_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 15,
+      "native_hr_resolution": [
+        1875,
+        1545
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 14.606,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\aztec_empire_1519_svg\\aztec_empire_1519_svg_blind_blend.png",
+      "pre_merge_overview_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\aztec_empire_1519_svg\\seg\\iter_1_numbered_overview.png",
+      "report_path": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/aztec_empire_1519_svg/trace_qa_report.json",
+      "simplify_tol_deg": 0,
+      "sovereign_collapse_count": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T21:40:20.354Z",
+      "year": 1519,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\aztec_empire_1519_svg\\aztec_empire_1519_svg_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\mexico_1836_1846_svg\\mexico_1836_1846_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 4,
+      "native_hr_resolution": [
+        2208,
+        1832
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 4.693,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\mexico_1836_1846_svg\\mexico_1836_1846_svg_blind_blend.png",
+      "pre_merge_overview_png": null,
+      "report_path": "histmap/1.data_raw/population_regional/JAGUAR/_shared/subadmin/georef/parsed_plates/mexico_1836_1846_svg/trace_qa_report.json",
+      "simplify_tol_deg": 0,
+      "sovereign_collapse_count": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T21:40:20.491Z",
+      "year": 1840,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\JAGUAR\\_shared\\subadmin_hgis\\parsed\\plates\\mexico_1836_1846_svg\\mexico_1836_1846_svg_zoom_crops.png"
+    }
+  ],
+  "verified_by_separate_auditor": true,
+  "worker_conv_id": "8701c5dc-6702-48a3-a272-2d8ca0f22179",
+  "worker_role": "viscount_subadmin_worker"
+}

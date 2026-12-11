@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Independent Read-Only @verifier (read_file)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "verified_at_gmt0": "2026-11-23T15:46:30Z",
+  "figures": [
+    {
+      "file": "lesser_antilles_bahamas_bermuda_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Equal-Area vector map of 10 island sub-regions (1838-2025) featuring a crisp upper-right Bermuda (32,3 deg N, 64,8 deg W) inset, clean 3-column legend, and well-spaced labels for Nassau, George Town, Oranjestad, Willemstad, Les Abymes, Fort-de-France, and Port of Spain."
+    },
+    {
+      "file": "lesser_antilles_bahamas_bermuda_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A charts 1838-2025 total growth rising to ~3,35M cleanly clear of the upper-left legend; Panel B 2025 density bars span Barbados (209), Trinidad and Tobago (161), and Bermuda (101) down to Cayman Islands (0)."
+    },
+    {
+      "file": "lesser_antilles_bahamas_bermuda_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A ranks 12 island cities from Nassau (296,7k) and Willemstad (137,8k) down to Arima (33,6k) on 0-300k ticks; Panel B fits 195 settlements on plain 100-100k log ticks with MathText alpha = 0,95, R^2 = 0,95."
+    }
+  ]
+}

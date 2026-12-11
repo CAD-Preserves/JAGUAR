@@ -1,0 +1,31 @@
+{
+  "domain": "sites_jaguar_mesoamerica",
+  "verified_by": "visual_auditor_agent",
+  "verified_at_utc": "2026-12-05T10:09:22Z",
+  "inspected_sheets": [
+    {
+      "file": "06_velkscala_jaguar_verification.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Inspected via read_file (Round 2): LAEA projection with Bermuda inset across 1000BC, 600AD, 1500AD, 1600AD, 1900AD, and 2020AD. Pre-industrial epochs (1000BC-1600AD) show crisp Mesoamerican basin, Maya lowland, and Antillean relief with seamless US-Mexico frontier continuity; 1900AD now properly restores Jamaica (~726k), Haiti (~1,43M), and El Salvador (~775k) without darkened islands or inverted Hispaniola border cliffs alongside Bermuda (40,2k); and 2020AD renders contemporary urbanisation (Bermuda 62,9k) with zero clipped panels or alpha holes."
+    },
+    {
+      "file": "kriged_periods_overview.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Inspected via read_file (Round 2): 4-panel mid-period diagnostic sheet showing (A) 1.817 observation catchments aligned along Natural Earth rivers and coasts across Mexico, Central America, Caribbean, and Bermuda; (B) 05_epiclassic_early_postclassic_toltec.png displaying crisp Basin of Mexico, Oaxaca, Yucatan-Peten, and Antillean relief with zero circular Voronoi halos; (C) popc_1000.png with seamless cross-border density gradients; and (D) local spatial gradient sharpness confirming 5-arcminute fluvial and topographic detail (min_hp15_mean=0,3326, min_dx_mean=0,2407)."
+    },
+    {
+      "file": "population_benchmarks_overview.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Inspected via read_file (Round 2): 4-panel late-period diagnostic sheet showing (A) 1.817 observation catchments and Natural Earth hydrography; (B) 08_bourbon_colonial_plantation.png capturing Bourbon New Spain, Bajio, and Caribbean plantation density shifts without isotropic Voronoi blobs; (C) popc_900.png showing continuous relief-hugging pre-modern population density with zero modern urban megacity backprojection and zero ISO3 border cliffs; and (D) crisp local gradient sharpness along valleys, escarpments, and coastlines."
+    }
+  ]
+}

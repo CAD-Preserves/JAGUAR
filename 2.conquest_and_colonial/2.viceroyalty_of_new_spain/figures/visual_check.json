@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Independent Read-Only @verifier (read_file)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "verified_at_gmt0": "2026-11-23T15:46:30Z",
+  "figures": [
+    {
+      "file": "viceroyalty_of_new_spain_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Equal-Area vector map of 12 Bourbon Intendencias and Provincias Internas (1535-1821) with zero modern borders, neat 3x4 bottom legend, and clear labels for Zacatecas, Guanajuato, Guadalajara, Ciudad de Mexico, Puebla, Oaxaca, and Merida."
+    },
+    {
+      "file": "viceroyalty_of_new_spain_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A charts 1600-1820 expansion from ~1,8M to ~4,6M cleanly below the upper-left legend; Panel B 1820 density bars cover 10 intendencias from Guanajuato (10) and Mexico (7,1) down to Arizpe (0,86)."
+    },
+    {
+      "file": "viceroyalty_of_new_spain_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A ranks 12 cities from Ciudad de Mexico (179,8k) and Guanajuato (70,6k) to Valladolid (21k); Panel B displays 826 settlements across 1-1k rank ticks and 100-100k population ticks with alpha = 0,67, R^2 = 0,99."
+    }
+  ]
+}

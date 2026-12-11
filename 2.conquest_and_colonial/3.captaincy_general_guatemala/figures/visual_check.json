@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Independent Read-Only @verifier (read_file)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "verified_at_gmt0": "2026-11-23T15:46:30Z",
+  "figures": [
+    {
+      "file": "captaincy_general_guatemala_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Equal-Area vector map of 8 colonial Central American jurisdictions (1524-1821) with zero modern borders, clean 3-column legend, and legible non-overlapping boxes for Coban, Quetzaltenango, Antigua Guatemala, San Salvador, Leon, Granada, and San Jose."
+    },
+    {
+      "file": "captaincy_general_guatemala_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A shows 1600-1820 population rising from ~520k to ~1,34M peak in 1800 with an unobstructed upper-left legend; Panel B 1820 density bars run from San Salvador (3,79) to Audiencia de Panama (1,39)."
+    },
+    {
+      "file": "captaincy_general_guatemala_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A ranks 12 settlements from Antigua Guatemala (37,5k) and Ciudad de Guatemala (31,5k) down to Masaya (9,8k); Panel B fits 190 settlements on plain 100-10k log ticks with MathText alpha = 0,9, R^2 = 0,88."
+    }
+  ]
+}

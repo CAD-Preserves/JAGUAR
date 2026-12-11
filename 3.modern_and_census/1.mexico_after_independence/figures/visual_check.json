@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Independent Read-Only @verifier (read_file)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "verified_at_gmt0": "2026-11-23T15:46:30Z",
+  "figures": [
+    {
+      "file": "mexico_after_independence_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Equal-Area vector map of 9 modern Mexican macro-regions (1821-2025) with dense settlement scatter, crisp 3x3 bottom legend, and non-overlapping callouts for Tijuana, Juarez, Monterrey, Leon de los Aldama, Guadalajara, Ciudad de Mexico, and Heroica Puebla."
+    },
+    {
+      "file": "mexico_after_independence_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A traces post-1821 Mexican expansion rising past 125M well clear of the upper-left legend; Panel B 2025 density bars span Valley of Mexico (309) and Bajio (106) down to North-Central (14,7) inhabitants/km^2."
+    },
+    {
+      "file": "mexico_after_independence_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Refreshed Panel A ranks 12 cities from Ciudad de Mexico (9,21M) and Monterrey (2,68M) to Zapopan (1,26M) on 0-9M ticks; Panel B fits 12.140 settlements (dot thousands) across 1-10k rank ticks with alpha = 0,95, R^2 = 0,95."
+    }
+  ]
+}

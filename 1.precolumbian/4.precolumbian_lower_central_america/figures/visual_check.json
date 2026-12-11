@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Independent Read-Only @verifier (read_file)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "verified_at_gmt0": "2026-11-23T15:46:30Z",
+  "figures": [
+    {
+      "file": "precolumbian_lower_central_america_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Equal-Area vector map of 6 Lower Central American sub-regions (10000BC-1502) with zero modern borders, tidy 3-column legend, and well-spaced labels for Subtiava, Managua Tipitapa, Quauhcapolca Rivas, Nicoya, Guayabo, Palmar Sur, and Nata."
+    },
+    {
+      "file": "precolumbian_lower_central_america_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A plots 10000BC-1500AD growth peaking past 520k with an unobstructed upper-left legend; Panel B 1500AD density bars run from Caribbean Nicaragua-Costa Rica (1,65) to Costa Rica Central Valley (0,91) with European commas."
+    },
+    {
+      "file": "precolumbian_lower_central_america_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A bars rank 12 settlements from Managua Tipitapa (11,6k) to Agua Caliente Cartago (5,3k) on 0-12k ticks; Panel B fits 112 settlements on plain 100-10k log ticks with MathText alpha = 0,45, R^2 = 0,97."
+    }
+  ]
+}

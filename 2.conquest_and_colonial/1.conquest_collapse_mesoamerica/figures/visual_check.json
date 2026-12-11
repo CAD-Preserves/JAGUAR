@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Independent Read-Only @verifier (read_file)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "verified_at_gmt0": "2026-11-23T15:46:30Z",
+  "figures": [
+    {
+      "file": "conquest_collapse_mesoamerica_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Equal-Area vector map of 7 early colonial Mesoamerican and Central American audiencias (1518-1650) with zero modern borders, crisp legend, and separated callouts for Zacatecas, Tzintzuntzan, Ciudad de Mexico, Tehuantepec, and Antigua Guatemala."
+    },
+    {
+      "file": "conquest_collapse_mesoamerica_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A illustrates the 1520-1600 demographic trough (~4,1M down to ~2,25M) and 1650 recovery (~3M) well below the upper-right legend; Panel B 1650 densities span Audiencia de Mexico (2,65) to Nueva Vizcaya (0,47)."
+    },
+    {
+      "file": "conquest_collapse_mesoamerica_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A ranks 12 settlements from Ciudad de Mexico (212k) and Cholula (36,8k) down to Zacatecas (16,8k); Panel B fits 99 settlements on plain 1k-100k log ticks with rendered alpha = 0,74, R^2 = 0,95."
+    }
+  ]
+}

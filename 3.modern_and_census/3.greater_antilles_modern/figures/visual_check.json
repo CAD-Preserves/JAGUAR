@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Independent Read-Only @verifier (read_file)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "verified_at_gmt0": "2026-11-23T15:46:30Z",
+  "figures": [
+    {
+      "file": "greater_antilles_modern_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Equal-Area vector map of 7 Greater Antilles sub-regions (1838-2025) with tidy 3-column legend and cleanly separated callouts for La Habana, Santiago de Cuba, Kingston, Port-au-Prince, Santiago de los Caballeros, Santo Domingo, and San Juan."
+    },
+    {
+      "file": "greater_antilles_modern_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A shows 1838-2025 growth reaching ~37M cleanly below the upper-left legend; Panel B 2025 densities span Haiti (327) and Dominican Republic (240) down to Central Cuba (47,2) inhabitants/km^2."
+    },
+    {
+      "file": "greater_antilles_modern_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A ranks 12 cities from Santo Domingo (2,75M) and La Habana (2,2M) to Petionville (271,2k) on 0-3M ticks; Panel B fits 292 settlements on plain 1k-1M log ticks with rendered alpha = 1,05, R^2 = 0,98."
+    }
+  ]
+}

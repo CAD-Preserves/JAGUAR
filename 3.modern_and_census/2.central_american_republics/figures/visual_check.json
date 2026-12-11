@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Independent Read-Only @verifier (read_file)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "verified_at_gmt0": "2026-11-23T15:46:30Z",
+  "figures": [
+    {
+      "file": "central_american_republics_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Equal-Area vector map of 8 republican Central American territories including the Canal Zone (1821-2025), clean 3-column legend, and clear labels for San Pedro Sula, Ciudad de Guatemala, Tegucigalpa, San Salvador, Managua, San Jose, and Ciudad de Panama."
+    },
+    {
+      "file": "central_american_republics_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A tracks 1821-2025 total growth climbing to ~45M with an unobstructed upper-left legend; Panel B 2025 density bars span El Salvador (240) and Panama Canal Zone (191) down to Belize (16,7)."
+    },
+    {
+      "file": "central_american_republics_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A ranks 12 cities from San Jose (1,45M) and Ciudad de Panama (1,13M) down to Cartago (232,3k) on 0-1,5M ticks; Panel B plots 469 settlements on plain 100-1M log ticks with MathText alpha = 0,92, R^2 = 0,98."
+    }
+  ]
+}

@@ -1,0 +1,718 @@
+{
+  "active_domestic_catchments": 1449,
+  "adm2_coverage_ratio": 0.8661,
+  "domestic_catchments": 1673,
+  "domestic_site_count_unique_sum": 11970,
+  "generated_at_gmt0": "2026-12-07T23:52:35.677Z",
+  "kriged_raster_stats": {
+    "01_palaeoindian_archaic": {
+      "active_cells": 26718,
+      "filename": "01_palaeoindian_archaic.png",
+      "max_value": 0.029275,
+      "mean_value": 0.00339,
+      "p50_value": 0.003084,
+      "p90_value": 0.005142,
+      "p99_value": 0.014072,
+      "valid_mask_cells": 45333
+    },
+    "02_early_middle_preclassic_olmec": {
+      "active_cells": 30599,
+      "filename": "02_early_middle_preclassic_olmec.png",
+      "max_value": 0.366787,
+      "mean_value": 0.004937,
+      "p50_value": 0.002261,
+      "p90_value": 0.01093,
+      "p99_value": 0.044244,
+      "valid_mask_cells": 45333
+    },
+    "03_late_preclassic_teotihuacan_rise": {
+      "active_cells": 32793,
+      "filename": "03_late_preclassic_teotihuacan_rise.png",
+      "max_value": 7.412364,
+      "mean_value": 0.061531,
+      "p50_value": 0.02903,
+      "p90_value": 0.141033,
+      "p99_value": 0.514522,
+      "valid_mask_cells": 45333
+    },
+    "04_classic_mesoamerica_maya_peak": {
+      "active_cells": 32798,
+      "filename": "04_classic_mesoamerica_maya_peak.png",
+      "max_value": 3.582026,
+      "mean_value": 0.074169,
+      "p50_value": 0.033417,
+      "p90_value": 0.169002,
+      "p99_value": 0.67735,
+      "valid_mask_cells": 45333
+    },
+    "05_epiclassic_early_postclassic_toltec": {
+      "active_cells": 33650,
+      "filename": "05_epiclassic_early_postclassic_toltec.png",
+      "max_value": 1.55984,
+      "mean_value": 0.033892,
+      "p50_value": 0.014397,
+      "p90_value": 0.076665,
+      "p99_value": 0.322115,
+      "valid_mask_cells": 45333
+    },
+    "06_late_postclassic_aztec_taino": {
+      "active_cells": 34230,
+      "filename": "06_late_postclassic_aztec_taino.png",
+      "max_value": 4.230988,
+      "mean_value": 0.055136,
+      "p50_value": 0.017177,
+      "p90_value": 0.135045,
+      "p99_value": 0.574164,
+      "valid_mask_cells": 45333
+    },
+    "07_conquest_epidemic_collapse": {
+      "active_cells": 33594,
+      "filename": "07_conquest_epidemic_collapse.png",
+      "max_value": 2.550795,
+      "mean_value": 0.033409,
+      "p50_value": 0.011024,
+      "p90_value": 0.080511,
+      "p99_value": 0.327448,
+      "valid_mask_cells": 45333
+    },
+    "08_bourbon_colonial_plantation": {
+      "active_cells": 34104,
+      "filename": "08_bourbon_colonial_plantation.png",
+      "max_value": 0.678864,
+      "mean_value": 0.008452,
+      "p50_value": 0.003578,
+      "p90_value": 0.019859,
+      "p99_value": 0.073626,
+      "valid_mask_cells": 45333
+    },
+    "09_independence_pre_census": {
+      "active_cells": 34222,
+      "filename": "09_independence_pre_census.png",
+      "max_value": 0.586758,
+      "mean_value": 0.006212,
+      "p50_value": 0.001695,
+      "p90_value": 0.014833,
+      "p99_value": 0.067622,
+      "valid_mask_cells": 45333
+    }
+  },
+  "median_voronoi_radius_km": 21.65,
+  "p90_voronoi_radius_km": 31.95,
+  "raw_tau1_dimensionless": 1.625,
+  "residual_kriging_wls_betas": {
+    "01_palaeoindian_archaic": {
+      "beta_0_hab": 0.01,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.0494,
+      "beta_4_coastal": 0.0882
+    },
+    "02_early_middle_preclassic_olmec": {
+      "beta_0_hab": 0.01,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.01,
+      "beta_4_coastal": 0.0568
+    },
+    "03_late_preclassic_teotihuacan_rise": {
+      "beta_0_hab": 0.01,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.01,
+      "beta_4_coastal": 0.0586
+    },
+    "04_classic_mesoamerica_maya_peak": {
+      "beta_0_hab": 0.01,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.01,
+      "beta_4_coastal": 0.0416
+    },
+    "05_epiclassic_early_postclassic_toltec": {
+      "beta_0_hab": 0.01,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.01,
+      "beta_4_coastal": 0.0179
+    },
+    "06_late_postclassic_aztec_taino": {
+      "beta_0_hab": 0.01,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.01,
+      "beta_4_coastal": 0.01
+    },
+    "07_conquest_epidemic_collapse": {
+      "beta_0_hab": 0.0111,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.0647,
+      "beta_4_coastal": 0.06
+    },
+    "08_bourbon_colonial_plantation": {
+      "beta_0_hab": 0.01,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.01,
+      "beta_4_coastal": 0.0315
+    },
+    "09_independence_pre_census": {
+      "beta_0_hab": 0.01,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.01,
+      "beta_4_coastal": 0.01
+    }
+  },
+  "tau1_dimensionless": 1.3355,
+  "tau2_dimensionless": 2.8713,
+  "urban_mask_applied": true,
+  "urban_mask_buffer_radius": 2,
+  "valid_cells": 45333,
+  "variogram_models": {
+    "01_palaeoindian_archaic": {
+      "c0_nugget": 0.000001,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 26.4,
+      "empirical_gammas": [
+        0.000007,
+        0.000007,
+        0.000009,
+        0.000015,
+        0.000014,
+        0.000014,
+        0.000013,
+        0.000012,
+        0.000011
+      ],
+      "empirical_u_lags": [
+        0.5518,
+        1.3011,
+        1.7826,
+        2.5365,
+        3.553,
+        4.8768,
+        6.7395,
+        9.3614,
+        12.7031
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.2196,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.01,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.0494,
+        "beta_4_coastal": 0.0882
+      },
+      "residual_r2": 0.9991,
+      "tau1_dimensionless": 1.2196,
+      "tau2_dimensionless": 2.622
+    },
+    "02_early_middle_preclassic_olmec": {
+      "c0_nugget": 0.000002,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 37.08,
+      "empirical_gammas": [
+        0.000003,
+        0.000003,
+        0.000013,
+        0.000014,
+        0.000019,
+        0.000023,
+        0.000027,
+        0.000028,
+        0.000028
+      ],
+      "empirical_u_lags": [
+        0.5518,
+        1.3011,
+        1.7826,
+        2.5365,
+        3.553,
+        4.8768,
+        6.7395,
+        9.3614,
+        12.7031
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.7128,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.01,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.01,
+        "beta_4_coastal": 0.0568
+      },
+      "residual_r2": 0.9992,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "03_late_preclassic_teotihuacan_rise": {
+      "c0_nugget": 0.000014,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 36.12,
+      "empirical_gammas": [
+        0.000021,
+        0.000021,
+        0.000052,
+        0.000059,
+        0.000072,
+        0.000087,
+        0.0001,
+        0.000113,
+        0.000124
+      ],
+      "empirical_u_lags": [
+        0.5518,
+        1.3011,
+        1.7826,
+        2.5365,
+        3.553,
+        4.8768,
+        6.7395,
+        9.3614,
+        12.7031
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.6682,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.01,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.01,
+        "beta_4_coastal": 0.0586
+      },
+      "residual_r2": 0.9995,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "04_classic_mesoamerica_maya_peak": {
+      "c0_nugget": 0.000016,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 36.1,
+      "empirical_gammas": [
+        0.000025,
+        0.000025,
+        0.000062,
+        0.000073,
+        0.000088,
+        0.000104,
+        0.000118,
+        0.000133,
+        0.000145
+      ],
+      "empirical_u_lags": [
+        0.5518,
+        1.3011,
+        1.7826,
+        2.5365,
+        3.553,
+        4.8768,
+        6.7395,
+        9.3614,
+        12.7031
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.6676,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.01,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.01,
+        "beta_4_coastal": 0.0416
+      },
+      "residual_r2": 0.9995,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "05_epiclassic_early_postclassic_toltec": {
+      "c0_nugget": 0.000008,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 36.27,
+      "empirical_gammas": [
+        0.000011,
+        0.000011,
+        0.000034,
+        0.000036,
+        0.000047,
+        0.000056,
+        0.000065,
+        0.000074,
+        0.000079
+      ],
+      "empirical_u_lags": [
+        0.5518,
+        1.3011,
+        1.7826,
+        2.5365,
+        3.553,
+        4.8768,
+        6.7395,
+        9.3614,
+        12.7031
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.6753,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.01,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.01,
+        "beta_4_coastal": 0.0179
+      },
+      "residual_r2": 0.9994,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "06_late_postclassic_aztec_taino": {
+      "c0_nugget": 0.000017,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 35.8,
+      "empirical_gammas": [
+        0.000036,
+        0.000036,
+        0.000092,
+        0.000086,
+        0.000123,
+        0.000148,
+        0.000175,
+        0.000208,
+        0.000236
+      ],
+      "empirical_u_lags": [
+        0.5518,
+        1.3011,
+        1.7826,
+        2.5365,
+        3.553,
+        4.8768,
+        6.7395,
+        9.3614,
+        12.7031
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.6535,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.01,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.01,
+        "beta_4_coastal": 0.01
+      },
+      "residual_r2": 0.9995,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "07_conquest_epidemic_collapse": {
+      "c0_nugget": 0.000012,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 35.89,
+      "empirical_gammas": [
+        0.000029,
+        0.000029,
+        0.000065,
+        0.000062,
+        0.00009,
+        0.000108,
+        0.000126,
+        0.000144,
+        0.000162
+      ],
+      "empirical_u_lags": [
+        0.5518,
+        1.3011,
+        1.7826,
+        2.5365,
+        3.553,
+        4.8768,
+        6.7395,
+        9.3614,
+        12.7031
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.6579,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.0111,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.0647,
+        "beta_4_coastal": 0.06
+      },
+      "residual_r2": 0.9996,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "08_bourbon_colonial_plantation": {
+      "c0_nugget": 0.000002,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 34.3,
+      "empirical_gammas": [
+        0.000004,
+        0.000004,
+        0.00001,
+        0.000011,
+        0.000014,
+        0.000015,
+        0.000016,
+        0.000017,
+        0.000019
+      ],
+      "empirical_u_lags": [
+        0.5518,
+        1.3011,
+        1.7826,
+        2.5365,
+        3.553,
+        4.8768,
+        6.7395,
+        9.3614,
+        12.7031
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.5843,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.01,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.01,
+        "beta_4_coastal": 0.0315
+      },
+      "residual_r2": 0.9992,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "09_independence_pre_census": {
+      "c0_nugget": 0.000001,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 34.06,
+      "empirical_gammas": [
+        0.000002,
+        0.000002,
+        0.000008,
+        0.000008,
+        0.00001,
+        0.000011,
+        0.000011,
+        0.000013,
+        0.000014
+      ],
+      "empirical_u_lags": [
+        0.5518,
+        1.3011,
+        1.7826,
+        2.5365,
+        3.553,
+        4.8768,
+        6.7395,
+        9.3614,
+        12.7031
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.5734,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.01,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.01,
+        "beta_4_coastal": 0.01
+      },
+      "residual_r2": 0.9991,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    }
+  },
+  "wls_covariates_active": true,
+  "arch_crowd_share": 0,
+  "arch_regional_share": 0.9919,
+  "jurisdiction_arch_coverage": {
+    "mexico": {
+      "total_sites": 8619,
+      "regional_sites": 8615,
+      "primary_sites": 8615,
+      "primary_regional_institutional_sites": 8615,
+      "regional_monograph_sites": 8536,
+      "national_register_sites": 79,
+      "radiocarbon_db_sites": 4,
+      "crowd_sites": 0,
+      "regional_share": 0.9995,
+      "crowd_share": 0,
+      "distinct_primary_regional_sources": 10,
+      "regional_sources": [
+        "cadb_pitt_regional_surveys",
+        "decm_relaciones_geograficas_16c",
+        "famsi_witschey_brown_mayagis",
+        "harvard_aadr_v66",
+        "harvard_dataverse_arch_atlas",
+        "rcesaret_basin_of_mexico_survey",
+        "sic_inah_mexico_register",
+        "swsn_southwest_nw_mexico",
+        "ucsb_maya_forest_gis",
+        "unesco_whc_official"
+      ]
+    },
+    "central_america": {
+      "total_sites": 2969,
+      "regional_sites": 2956,
+      "primary_sites": 2956,
+      "primary_regional_institutional_sites": 2956,
+      "regional_monograph_sites": 2944,
+      "national_register_sites": 12,
+      "radiocarbon_db_sites": 13,
+      "crowd_sites": 0,
+      "regional_share": 0.9956,
+      "crowd_share": 0,
+      "distinct_primary_regional_sources": 9,
+      "regional_sources": [
+        "agol_honduras_western_maya",
+        "cadb_pitt_regional_surveys",
+        "decm_relaciones_geograficas_16c",
+        "famsi_witschey_brown_mayagis",
+        "harvard_aadr_v66",
+        "harvard_dataverse_arch_atlas",
+        "rmgir_mesoamerica_national_gis",
+        "ucsb_maya_forest_gis",
+        "unesco_whc_official"
+      ]
+    },
+    "caribbean": {
+      "total_sites": 382,
+      "regional_sites": 302,
+      "primary_sites": 302,
+      "primary_regional_institutional_sites": 302,
+      "regional_monograph_sites": 263,
+      "national_register_sites": 39,
+      "radiocarbon_db_sites": 80,
+      "crowd_sites": 0,
+      "regional_share": 0.7906,
+      "crowd_share": 0,
+      "distinct_primary_regional_sources": 7,
+      "regional_sources": [
+        "centaur_bermuda_historic_parishes",
+        "dans_nexus1492_montecristi",
+        "decm_relaciones_geograficas_16c",
+        "harvard_aadr_v66",
+        "harvard_dataverse_arch_atlas",
+        "nps_nrhp_caribbean_register",
+        "unesco_whc_official"
+      ]
+    }
+  },
+  "source_provenance_breakdown": {
+    "total_sites": 11970,
+    "primary_regional_institutional_sites": 11873,
+    "regional_monograph_sites": 11743,
+    "national_register_sites": 130,
+    "radiocarbon_db_sites": 97,
+    "crowd_sites": 0,
+    "regional_share": 0.9919,
+    "crowd_share": 0,
+    "distinct_primary_regional_sources": 15,
+    "by_source": {
+      "famsi_witschey_brown_mayagis": {
+        "count": 3246,
+        "source_tier": "regional_monograph"
+      },
+      "ucsb_maya_forest_gis": {
+        "count": 2424,
+        "source_tier": "regional_monograph"
+      },
+      "decm_relaciones_geograficas_16c": {
+        "count": 2416,
+        "source_tier": "regional_monograph"
+      },
+      "harvard_dataverse_arch_atlas": {
+        "count": 1572,
+        "source_tier": "regional_monograph"
+      },
+      "rcesaret_basin_of_mexico_survey": {
+        "count": 1292,
+        "source_tier": "regional_monograph"
+      },
+      "cadb_pitt_regional_surveys": {
+        "count": 348,
+        "source_tier": "regional_monograph"
+      },
+      "swsn_southwest_nw_mexico": {
+        "count": 294,
+        "source_tier": "regional_monograph"
+      },
+      "svea_c14_cleaned_dedup": {
+        "count": 95,
+        "source_tier": "radiocarbon_db"
+      },
+      "harvard_aadr_v66": {
+        "count": 73,
+        "source_tier": "regional_monograph"
+      },
+      "sic_inah_mexico_register": {
+        "count": 70,
+        "source_tier": "national_register"
+      },
+      "dans_nexus1492_montecristi": {
+        "count": 69,
+        "source_tier": "regional_monograph"
+      },
+      "unesco_whc_official": {
+        "count": 31,
+        "source_tier": "national_register"
+      },
+      "nps_nrhp_caribbean_register": {
+        "count": 24,
+        "source_tier": "national_register"
+      },
+      "centaur_bermuda_historic_parishes": {
+        "count": 8,
+        "source_tier": "regional_monograph"
+      },
+      "rmgir_mesoamerica_national_gis": {
+        "count": 5,
+        "source_tier": "national_register"
+      },
+      "philriris_caribbean_14c": {
+        "count": 2,
+        "source_tier": "radiocarbon_db"
+      },
+      "agol_honduras_western_maya": {
+        "count": 1,
+        "source_tier": "regional_monograph"
+      }
+    }
+  },
+  "subadmin_hgis_mass_conservation": {
+    "deferred_to_stage_a": true,
+    "scaling_mode": "discrete_scanline"
+  },
+  "centaur_frontier_harmonisation": {
+    "border_pixels": 328,
+    "elapsed_seconds": 25.67,
+    "harmonised_years": 52
+  }
+}

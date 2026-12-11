@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Independent Read-Only @verifier (read_file)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "verified_at_gmt0": "2026-11-23T15:46:30Z",
+  "figures": [
+    {
+      "file": "precolumbian_mesoamerica_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Upright Equal-Area vector map of 7 Pre-Columbian Mesoamerican sub-regions (10000BC-1200AD) with zero modern borders, clean 3-column bottom legend, and unobstructed callouts for Teotihuacan, El Tajin, Cantona, Xochicalco, Matacapan, Monte Alban, and Guachimontones."
+    },
+    {
+      "file": "precolumbian_mesoamerica_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A upper-left legend leaves the 1000BC chapter total peak (~1,75M) completely unobstructed over 10000BC-1200AD; Panel B horizontal density bars for 1200AD span 1,84 (Gulf Olmec) down to 0,54 inhabitants/km^2 with European commas."
+    },
+    {
+      "file": "precolumbian_mesoamerica_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A ranks 12 settlements from Teotihuacan (124k) and Cantona Site (79,4k) to Matacapan Site (14,6k); Panel B plots 336 settlements on plain log-log axes (1-100, 100-100k) with crisp MathText power fit alpha = 1,09, R^2 = 0,88."
+    }
+  ]
+}

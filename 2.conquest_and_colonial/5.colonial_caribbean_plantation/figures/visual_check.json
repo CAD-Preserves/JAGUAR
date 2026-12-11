@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Independent Read-Only @verifier (read_file)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "verified_at_gmt0": "2026-11-23T15:46:30Z",
+  "figures": [
+    {
+      "file": "colonial_caribbean_plantation_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Equal-Area vector map of 9 colonial plantation jurisdictions (1650-1898) with zero modern borders, clear upper-right Bermuda (32,3 deg N, 64,8 deg W) inset, and unobstructed labels for La Habana, Puerto Principe, Santiago de Cuba, Kingston, Port-au-Prince, San Juan, and Port of Spain."
+    },
+    {
+      "file": "colonial_caribbean_plantation_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A charts 1700-1890 growth from ~475k to ~1,24M cleanly below the upper-left legend; Panel B 1890 density bars span Dutch and Danish Antilles (8,5) and French Saint-Domingue (5,6) down to Spanish Puerto Rico (1,16)."
+    },
+    {
+      "file": "colonial_caribbean_plantation_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A highlights La Habana (236k) ahead of Port-au-Prince (61k) down to Saint-Pierre Martinique (25,4k); Panel B fits 143 settlements on plain 1k-100k log ticks with MathText alpha = 0,75, R^2 = 0,98."
+    }
+  ]
+}

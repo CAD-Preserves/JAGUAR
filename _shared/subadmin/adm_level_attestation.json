@@ -1,0 +1,147 @@
+{
+  "schema_version": "4.0_adm123_attestation",
+  "region": "JAGUAR",
+  "updated_at_utc": "2026-12-07T04:24:33Z",
+  "entries": [
+    {
+      "polity": "Archaic & Early/Middle Formative Mesoamerica and Caribbean",
+      "year_start": -10000,
+      "year_end": -501,
+      "adm1_status": "NOT_ATTESTED",
+      "adm2_status": "NOT_ATTESTED",
+      "adm3_status": "NOT_ATTESTED",
+      "primary_sources": [
+        "Evans (2013)",
+        "Pool (2007) Olmec Archaeology"
+      ],
+      "notes": "Pre-500 BCE Olmec and Formative horizons lack contiguous sub-administrative boundary cartography."
+    },
+    {
+      "polity": "Preclassic & Classic Mesoamerica (Maya Polities, Teotihuacan, Monte Alban)",
+      "year_start": -500,
+      "year_end": 899,
+      "adm1_status": "PARTIAL",
+      "adm2_status": "NOT_ATTESTED",
+      "adm3_status": "NOT_ATTESTED",
+      "primary_sources": [
+        "Martin & Grube (2008)",
+        "Sharpes & Traxler (2006) Maya Polities"
+      ],
+      "notes": "Major Classic Maya, Zapotec, and Central Mexican regional spheres attested at ADM1; lower districts unattested."
+    },
+    {
+      "polity": "Postclassic Mesoamerica (Toltec Sphere, Maya Confederations)",
+      "year_start": 900,
+      "year_end": 1440,
+      "adm1_status": "ATTESTED",
+      "adm2_status": "NOT_ATTESTED",
+      "adm3_status": "NOT_ATTESTED",
+      "primary_sources": [
+        "Barlow (1949)",
+        "Roys (1957) Political Geography of the Yucatan Maya"
+      ],
+      "notes": "Toltec-era Mesoamerican spheres and Yucatan/Maya regional polities attested at ADM1."
+    },
+    {
+      "polity": "Triple Alliance (Excan Tlatoloyan), Tarascan, Maya Kuchkabalob & Taino Cacicazgos",
+      "year_start": 1441,
+      "year_end": 1518,
+      "adm1_status": "ATTESTED",
+      "adm2_status": "PARTIAL",
+      "adm3_status": "NOT_ATTESTED",
+      "primary_sources": [
+        "Codex Mendoza / Berdan & Anawalt (1992)",
+        "Roys (1957)",
+        "Vega (1980) Cacicazgos de la Espanola"
+      ],
+      "notes": "38 Triple Alliance tribute provinces, Yucatan kuchkabalob, Purepecha Tzintzuntzan, and 5 Hispaniola Taino cacicazgos attested."
+    },
+    {
+      "polity": "Early Colonial New Spain, Guatemala, Panama & Caribbean",
+      "year_start": 1519,
+      "year_end": 1686,
+      "adm1_status": "ATTESTED",
+      "adm2_status": "PARTIAL",
+      "adm3_status": "NOT_ATTESTED",
+      "primary_sources": [
+        "DECM (Acuna 1577-1585 / Gerhard 1972-1993)",
+        "HGIS de las Indias (Stangl 2019)",
+        "Colonial Jamaica Parishes (1655)"
+      ],
+      "notes": "Audiencias/Provincias at ADM1; Provincias Menores, Relaciones Geograficas jurisdictions, and 1655 Jamaica parishes attested at ADM2."
+    },
+    {
+      "polity": "Late Colonial New Spain Intendencias, Central America & Caribbean",
+      "year_start": 1687,
+      "year_end": 1820,
+      "adm1_status": "ATTESTED",
+      "adm2_status": "ATTESTED",
+      "adm3_status": "PARTIAL",
+      "primary_sources": [
+        "HGIS de las Indias (1701-1808 LCG + da_dem_territorios)",
+        "Revillagigedo 1793",
+        "Juarros 1808"
+      ],
+      "notes": "Provincias/Bourbon Intendencias at ADM1, Jurisdicciones/Provincias Menores/Parishes at ADM2, and sub-jurisdictional Partidos at ADM3."
+    },
+    {
+      "polity": "Post-Independence Republics of Mexico, Central America & Caribbean",
+      "year_start": 1821,
+      "year_end": 1883,
+      "adm1_status": "ATTESTED",
+      "adm2_status": "PARTIAL",
+      "adm3_status": "NOT_ATTESTED",
+      "primary_sources": [
+        "Bexar 1824 Mexico",
+        "Siete Leyes 1836",
+        "OpenHistoricalMap",
+        "Statoids / Early Republican Censuses"
+      ],
+      "notes": "Mexican states/departments, Federal Republic of Central America, Haiti, Dominican Republic 1844 provinces, and Caribbean colonies attested."
+    },
+    {
+      "polity": "Porfirian Mexico, Central America & Caribbean Colonies/Republics",
+      "year_start": 1884,
+      "year_end": 1919,
+      "adm1_status": "ATTESTED",
+      "adm2_status": "ATTESTED",
+      "adm3_status": "NOT_ATTESTED",
+      "primary_sources": [
+        "Lurtz (2024) 1900 States & 326 Districts",
+        "INEGI Censuses (1895-1910)",
+        "US War Dept 1899/1910 PR & Cuba"
+      ],
+      "notes": "Porfirian Mexican states & 326 distritos/partidos, Central American departments, and 7 PR departments / 78 municipios attested."
+    },
+    {
+      "polity": "20th-Century Mexico, Central America & Caribbean Decolonisation",
+      "year_start": 1920,
+      "year_end": 1969,
+      "adm1_status": "ATTESTED",
+      "adm2_status": "ATTESTED",
+      "adm3_status": "PARTIAL",
+      "primary_sources": [
+        "INEGI & geoBoundaries MEX ADM1/2 + Oaxaca 30 Distritos",
+        "US Census PR (1950-1960)",
+        "Panama 1950 & Jamaica 1962"
+      ],
+      "notes": "Mexico 32 federal entities, 30 Oaxaca Distritos + 1,888 Municipios at ADM2 and 570 Oaxaca Municipios at ADM3; PR Municipios + Barrios; Jamaica Communities."
+    },
+    {
+      "polity": "Contemporary JAGUAR ADM1/ADM2/ADM3 Hierarchy",
+      "year_start": 1970,
+      "year_end": 2026,
+      "adm1_status": "ATTESTED",
+      "adm2_status": "ATTESTED",
+      "adm3_status": "ATTESTED",
+      "primary_sources": [
+        "INEGI ITER 1990-2020 & HDX CONAPO 2024",
+        "HDX COD-PS CA/HTI",
+        "INEC Panama 2023",
+        "US Census PR 2010-2024",
+        "INSEE 1982-2023"
+      ],
+      "notes": "Full ADM1/ADM2/ADM3 across Oaxaca Municipios, Costa Rica 492 Distritos, Panama 628 Corregimientos, Haiti 140 Communes, and El Salvador 262 Distritos (2024+)."
+    }
+  ]
+}

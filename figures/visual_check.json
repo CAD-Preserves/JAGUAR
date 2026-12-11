@@ -1,0 +1,39 @@
+{
+  "approved": true,
+  "inspector": "Independent Read-Only @verifier (read_file)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "verified_at_gmt0": "2026-11-23T15:46:30Z",
+  "figures": [
+    {
+      "file": "jaguar_areal_coverage_hero.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Six Equal-Area vector panels A to F span 10000BC-2025 with smooth polygons, no modern country borders on Pre-Columbian/Colonial panels A to E, and crisp Bermuda (32,3 deg N, 64,8 deg W) insets in Panels E and F."
+    },
+    {
+      "file": "jaguar_longrun_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Dual-panel trajectory cleanly pairs Panel A log-scale Holocene curve (1M, 10M, 100M ticks; lower-right legend) with Panel B linear 1500-2025 expansion up to 200M+ (upper-left legend), zero overlaps."
+    },
+    {
+      "file": "jaguar_kriging_diagnostics.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A residual variograms (tau_1 = 1,35, tau_2 = 2,9; four era curves with R^2 = 0,999 to 1) and Panel B archaeological archive bars (3.246 FAMSI down to 73 AADR) sit cleanly with a wide inter-panel gutter and zero spine collision."
+    },
+    {
+      "file": "jaguar_urban_hierarchy_evolution.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A shows 14 chapter rank-size exponents (0,45 to 1,09; Ch 11 at 0,95, R^2 = 0,95) with white halos keeping every label crisp over the x = 1 dashed line; Panel B plots four Mexican era curves up to 9,21M with plain log ticks."
+    },
+    {
+      "file": "jaguar_subadmin_coverage.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A tracks active HGIS sub-admin units (rising to ~307) and direct census enumerations (to ~263) from 1500-2025, separated by a generous white gutter from Panel B archival series bars (23 to 1.181 observations)."
+    }
+  ]
+}

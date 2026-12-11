@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Independent Read-Only @verifier (read_file)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "verified_at_gmt0": "2026-11-23T15:46:30Z",
+  "figures": [
+    {
+      "file": "classic_postclassic_maya_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Smooth Equal-Area vector map of 6 Maya sub-regions (2000BC-1524) with zero modern country borders, tidy bottom legend, and cleanly separated labels for Dzibilchaltun, Chichen Itza, Coba, El Mirador, La Milpa, Tikal, and Caracol."
+    },
+    {
+      "file": "classic_postclassic_maya_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A upper-left legend clears the Maya total trajectory rising to a ~1,33M Classic peak around 1000AD; Panel B 1500AD density bars span Northern Yucatan Karst Shelf (4,74) down to South-Eastern Maya (0,7) with clean gutter spacing."
+    },
+    {
+      "file": "classic_postclassic_maya_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A displays top 12 Maya settlements from Caracol (99,2k) and El Mirador (78,6k) to Nojpeten Tayasal (24,6k); Panel B fits 122 settlements on plain log ticks (1k-100k) with rendered alpha = 0,69, R^2 = 0,99."
+    }
+  ]
+}

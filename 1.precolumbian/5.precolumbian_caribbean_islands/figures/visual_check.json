@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "inspector": "Independent Read-Only @verifier (read_file)",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "verified_at_gmt0": "2026-11-23T15:46:30Z",
+  "figures": [
+    {
+      "file": "precolumbian_caribbean_islands_regional_map.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Equal-Area vector map of 7 Pre-Columbian Caribbean sub-regions (5000BC-1492AD) with zero modern borders, clean legend, and separated callouts for Banes Maniabon, White Marl Site, En Bas Saline, Magua La Vega, Xaragua Yaguana, Higuey, and Guaynia Guanica."
+    },
+    {
+      "file": "precolumbian_caribbean_islands_population_trajectory.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A depicts 5000BC-1450AD growth reaching ~240k well clear of the upper-left legend; Panel B 1400AD density bars span Hispaniola (1,02) down to Puerto Rico and Virgin Islands (0,09) on 0-1,2 European decimal ticks."
+    },
+    {
+      "file": "precolumbian_caribbean_islands_urban_hierarchy.png",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Panel A lists 12 Taino and Ciboney settlements from Magua La Vega (5,7k) to Caguana Site (2,5k) on 0-6k ticks; Panel B plots 102 settlements on plain 100-10k log ticks with crisp power fit alpha = 0,46, R^2 = 0,97."
+    }
+  ]
+}
