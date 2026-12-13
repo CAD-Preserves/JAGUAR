@@ -3,137 +3,137 @@
   "adm2_coverage_ratio": 0.8661,
   "domestic_catchments": 1673,
   "domestic_site_count_unique_sum": 11970,
-  "generated_at_gmt0": "2026-12-07T23:52:35.677Z",
+  "generated_at_gmt0": "2026-12-13T07:08:38.940Z",
   "kriged_raster_stats": {
     "01_palaeoindian_archaic": {
       "active_cells": 26718,
       "filename": "01_palaeoindian_archaic.png",
-      "max_value": 0.029275,
+      "max_value": 0.029274,
       "mean_value": 0.00339,
-      "p50_value": 0.003084,
-      "p90_value": 0.005142,
-      "p99_value": 0.014072,
-      "valid_mask_cells": 45333
+      "p50_value": 0.003083,
+      "p90_value": 0.00515,
+      "p99_value": 0.014073,
+      "valid_mask_cells": 45239
     },
     "02_early_middle_preclassic_olmec": {
-      "active_cells": 30599,
+      "active_cells": 30598,
       "filename": "02_early_middle_preclassic_olmec.png",
-      "max_value": 0.366787,
+      "max_value": 0.370484,
       "mean_value": 0.004937,
-      "p50_value": 0.002261,
-      "p90_value": 0.01093,
-      "p99_value": 0.044244,
-      "valid_mask_cells": 45333
+      "p50_value": 0.002267,
+      "p90_value": 0.010959,
+      "p99_value": 0.04358,
+      "valid_mask_cells": 45239
     },
     "03_late_preclassic_teotihuacan_rise": {
       "active_cells": 32793,
       "filename": "03_late_preclassic_teotihuacan_rise.png",
-      "max_value": 7.412364,
-      "mean_value": 0.061531,
-      "p50_value": 0.02903,
-      "p90_value": 0.141033,
-      "p99_value": 0.514522,
-      "valid_mask_cells": 45333
+      "max_value": 6.939484,
+      "mean_value": 0.060599,
+      "p50_value": 0.029112,
+      "p90_value": 0.137821,
+      "p99_value": 0.495101,
+      "valid_mask_cells": 45239
     },
     "04_classic_mesoamerica_maya_peak": {
-      "active_cells": 32798,
+      "active_cells": 32802,
       "filename": "04_classic_mesoamerica_maya_peak.png",
-      "max_value": 3.582026,
-      "mean_value": 0.074169,
-      "p50_value": 0.033417,
-      "p90_value": 0.169002,
-      "p99_value": 0.67735,
-      "valid_mask_cells": 45333
+      "max_value": 3.4455,
+      "mean_value": 0.072979,
+      "p50_value": 0.032903,
+      "p90_value": 0.164427,
+      "p99_value": 0.674188,
+      "valid_mask_cells": 45239
     },
     "05_epiclassic_early_postclassic_toltec": {
-      "active_cells": 33650,
+      "active_cells": 33735,
       "filename": "05_epiclassic_early_postclassic_toltec.png",
-      "max_value": 1.55984,
-      "mean_value": 0.033892,
-      "p50_value": 0.014397,
-      "p90_value": 0.076665,
-      "p99_value": 0.322115,
-      "valid_mask_cells": 45333
+      "max_value": 1.505034,
+      "mean_value": 0.033118,
+      "p50_value": 0.014257,
+      "p90_value": 0.074794,
+      "p99_value": 0.312228,
+      "valid_mask_cells": 45239
     },
     "06_late_postclassic_aztec_taino": {
-      "active_cells": 34230,
+      "active_cells": 34184,
       "filename": "06_late_postclassic_aztec_taino.png",
-      "max_value": 4.230988,
-      "mean_value": 0.055136,
-      "p50_value": 0.017177,
-      "p90_value": 0.135045,
-      "p99_value": 0.574164,
-      "valid_mask_cells": 45333
+      "max_value": 3.159707,
+      "mean_value": 0.053738,
+      "p50_value": 0.01747,
+      "p90_value": 0.133976,
+      "p99_value": 0.54234,
+      "valid_mask_cells": 45239
     },
     "07_conquest_epidemic_collapse": {
-      "active_cells": 33594,
+      "active_cells": 33606,
       "filename": "07_conquest_epidemic_collapse.png",
-      "max_value": 2.550795,
-      "mean_value": 0.033409,
-      "p50_value": 0.011024,
-      "p90_value": 0.080511,
-      "p99_value": 0.327448,
-      "valid_mask_cells": 45333
+      "max_value": 2.568474,
+      "mean_value": 0.033482,
+      "p50_value": 0.011665,
+      "p90_value": 0.080616,
+      "p99_value": 0.313048,
+      "valid_mask_cells": 45239
     },
     "08_bourbon_colonial_plantation": {
-      "active_cells": 34104,
+      "active_cells": 34131,
       "filename": "08_bourbon_colonial_plantation.png",
-      "max_value": 0.678864,
-      "mean_value": 0.008452,
-      "p50_value": 0.003578,
-      "p90_value": 0.019859,
-      "p99_value": 0.073626,
-      "valid_mask_cells": 45333
+      "max_value": 0.665452,
+      "mean_value": 0.008404,
+      "p50_value": 0.003521,
+      "p90_value": 0.019934,
+      "p99_value": 0.07131,
+      "valid_mask_cells": 45239
     },
     "09_independence_pre_census": {
-      "active_cells": 34222,
+      "active_cells": 34211,
       "filename": "09_independence_pre_census.png",
-      "max_value": 0.586758,
-      "mean_value": 0.006212,
-      "p50_value": 0.001695,
-      "p90_value": 0.014833,
-      "p99_value": 0.067622,
-      "valid_mask_cells": 45333
+      "max_value": 0.580147,
+      "mean_value": 0.006215,
+      "p50_value": 0.001735,
+      "p90_value": 0.01483,
+      "p99_value": 0.067296,
+      "valid_mask_cells": 45239
     }
   },
   "median_voronoi_radius_km": 21.65,
   "p90_voronoi_radius_km": 31.95,
-  "raw_tau1_dimensionless": 1.625,
+  "raw_tau1_dimensionless": 1.6237,
   "residual_kriging_wls_betas": {
     "01_palaeoindian_archaic": {
       "beta_0_hab": 0.01,
       "beta_1_nat": 0.01,
       "beta_2_eco": 0.01,
-      "beta_3_fluvial": 0.0494,
-      "beta_4_coastal": 0.0882
+      "beta_3_fluvial": 0.0483,
+      "beta_4_coastal": 0.0837
     },
     "02_early_middle_preclassic_olmec": {
       "beta_0_hab": 0.01,
       "beta_1_nat": 0.01,
       "beta_2_eco": 0.01,
       "beta_3_fluvial": 0.01,
-      "beta_4_coastal": 0.0568
+      "beta_4_coastal": 0.0511
     },
     "03_late_preclassic_teotihuacan_rise": {
       "beta_0_hab": 0.01,
       "beta_1_nat": 0.01,
       "beta_2_eco": 0.01,
       "beta_3_fluvial": 0.01,
-      "beta_4_coastal": 0.0586
+      "beta_4_coastal": 0.0504
     },
     "04_classic_mesoamerica_maya_peak": {
       "beta_0_hab": 0.01,
       "beta_1_nat": 0.01,
       "beta_2_eco": 0.01,
       "beta_3_fluvial": 0.01,
-      "beta_4_coastal": 0.0416
+      "beta_4_coastal": 0.0333
     },
     "05_epiclassic_early_postclassic_toltec": {
       "beta_0_hab": 0.01,
       "beta_1_nat": 0.01,
       "beta_2_eco": 0.01,
       "beta_3_fluvial": 0.01,
-      "beta_4_coastal": 0.0179
+      "beta_4_coastal": 0.01
     },
     "06_late_postclassic_aztec_taino": {
       "beta_0_hab": 0.01,
@@ -143,18 +143,18 @@
       "beta_4_coastal": 0.01
     },
     "07_conquest_epidemic_collapse": {
-      "beta_0_hab": 0.0111,
+      "beta_0_hab": 0.0121,
       "beta_1_nat": 0.01,
       "beta_2_eco": 0.01,
-      "beta_3_fluvial": 0.0647,
-      "beta_4_coastal": 0.06
+      "beta_3_fluvial": 0.0633,
+      "beta_4_coastal": 0.0626
     },
     "08_bourbon_colonial_plantation": {
       "beta_0_hab": 0.01,
       "beta_1_nat": 0.01,
       "beta_2_eco": 0.01,
       "beta_3_fluvial": 0.01,
-      "beta_4_coastal": 0.0315
+      "beta_4_coastal": 0.0314
     },
     "09_independence_pre_census": {
       "beta_0_hab": 0.01,
@@ -168,7 +168,7 @@
   "tau2_dimensionless": 2.8713,
   "urban_mask_applied": true,
   "urban_mask_buffer_radius": 2,
-  "valid_cells": 45333,
+  "valid_cells": 45239,
   "variogram_models": {
     "01_palaeoindian_archaic": {
       "c0_nugget": 0.000001,
@@ -205,8 +205,8 @@
         "beta_0_hab": 0.01,
         "beta_1_nat": 0.01,
         "beta_2_eco": 0.01,
-        "beta_3_fluvial": 0.0494,
-        "beta_4_coastal": 0.0882
+        "beta_3_fluvial": 0.0483,
+        "beta_4_coastal": 0.0837
       },
       "residual_r2": 0.9991,
       "tau1_dimensionless": 1.2196,
@@ -216,7 +216,7 @@
       "c0_nugget": 0.000002,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 37.08,
+      "effective_short_range_km": 37.09,
       "empirical_gammas": [
         0.000003,
         0.000003,
@@ -242,13 +242,13 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.7128,
+      "raw_tau1_dimensionless": 1.713,
       "residual_kriging_wls_betas": {
         "beta_0_hab": 0.01,
         "beta_1_nat": 0.01,
         "beta_2_eco": 0.01,
         "beta_3_fluvial": 0.01,
-        "beta_4_coastal": 0.0568
+        "beta_4_coastal": 0.0511
       },
       "residual_r2": 0.9992,
       "tau1_dimensionless": 1.35,
@@ -258,7 +258,7 @@
       "c0_nugget": 0.000014,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 36.12,
+      "effective_short_range_km": 36.14,
       "empirical_gammas": [
         0.000021,
         0.000021,
@@ -284,13 +284,13 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.6682,
+      "raw_tau1_dimensionless": 1.6693,
       "residual_kriging_wls_betas": {
         "beta_0_hab": 0.01,
         "beta_1_nat": 0.01,
         "beta_2_eco": 0.01,
         "beta_3_fluvial": 0.01,
-        "beta_4_coastal": 0.0586
+        "beta_4_coastal": 0.0504
       },
       "residual_r2": 0.9995,
       "tau1_dimensionless": 1.35,
@@ -300,7 +300,7 @@
       "c0_nugget": 0.000016,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 36.1,
+      "effective_short_range_km": 36.11,
       "empirical_gammas": [
         0.000025,
         0.000025,
@@ -326,13 +326,13 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.6676,
+      "raw_tau1_dimensionless": 1.6677,
       "residual_kriging_wls_betas": {
         "beta_0_hab": 0.01,
         "beta_1_nat": 0.01,
         "beta_2_eco": 0.01,
         "beta_3_fluvial": 0.01,
-        "beta_4_coastal": 0.0416
+        "beta_4_coastal": 0.0333
       },
       "residual_r2": 0.9995,
       "tau1_dimensionless": 1.35,
@@ -342,7 +342,7 @@
       "c0_nugget": 0.000008,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 36.27,
+      "effective_short_range_km": 36.28,
       "empirical_gammas": [
         0.000011,
         0.000011,
@@ -368,13 +368,13 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.6753,
+      "raw_tau1_dimensionless": 1.6757,
       "residual_kriging_wls_betas": {
         "beta_0_hab": 0.01,
         "beta_1_nat": 0.01,
         "beta_2_eco": 0.01,
         "beta_3_fluvial": 0.01,
-        "beta_4_coastal": 0.0179
+        "beta_4_coastal": 0.01
       },
       "residual_r2": 0.9994,
       "tau1_dimensionless": 1.35,
@@ -384,17 +384,17 @@
       "c0_nugget": 0.000017,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 35.8,
+      "effective_short_range_km": 35.71,
       "empirical_gammas": [
         0.000036,
         0.000036,
-        0.000092,
-        0.000086,
-        0.000123,
-        0.000148,
-        0.000175,
-        0.000208,
-        0.000236
+        0.000091,
+        0.000085,
+        0.000122,
+        0.000146,
+        0.000173,
+        0.000206,
+        0.000234
       ],
       "empirical_u_lags": [
         0.5518,
@@ -410,7 +410,7 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.6535,
+      "raw_tau1_dimensionless": 1.6493,
       "residual_kriging_wls_betas": {
         "beta_0_hab": 0.01,
         "beta_1_nat": 0.01,
@@ -426,17 +426,17 @@
       "c0_nugget": 0.000012,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 35.89,
+      "effective_short_range_km": 35.68,
       "empirical_gammas": [
         0.000029,
         0.000029,
         0.000065,
-        0.000062,
-        0.00009,
-        0.000108,
-        0.000126,
-        0.000144,
-        0.000162
+        0.000061,
+        0.000089,
+        0.000106,
+        0.000124,
+        0.000142,
+        0.000161
       ],
       "empirical_u_lags": [
         0.5518,
@@ -452,23 +452,23 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.6579,
+      "raw_tau1_dimensionless": 1.648,
       "residual_kriging_wls_betas": {
-        "beta_0_hab": 0.0111,
+        "beta_0_hab": 0.0121,
         "beta_1_nat": 0.01,
         "beta_2_eco": 0.01,
-        "beta_3_fluvial": 0.0647,
-        "beta_4_coastal": 0.06
+        "beta_3_fluvial": 0.0633,
+        "beta_4_coastal": 0.0626
       },
       "residual_r2": 0.9996,
       "tau1_dimensionless": 1.35,
       "tau2_dimensionless": 2.9025
     },
     "08_bourbon_colonial_plantation": {
-      "c0_nugget": 0.000002,
+      "c0_nugget": 0.000001,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 34.3,
+      "effective_short_range_km": 34.28,
       "empirical_gammas": [
         0.000004,
         0.000004,
@@ -494,13 +494,13 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.5843,
+      "raw_tau1_dimensionless": 1.5836,
       "residual_kriging_wls_betas": {
         "beta_0_hab": 0.01,
         "beta_1_nat": 0.01,
         "beta_2_eco": 0.01,
         "beta_3_fluvial": 0.01,
-        "beta_4_coastal": 0.0315
+        "beta_4_coastal": 0.0314
       },
       "residual_r2": 0.9992,
       "tau1_dimensionless": 1.35,
@@ -510,7 +510,7 @@
       "c0_nugget": 0.000001,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 34.06,
+      "effective_short_range_km": 34.05,
       "empirical_gammas": [
         0.000002,
         0.000002,
@@ -536,7 +536,7 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.5734,
+      "raw_tau1_dimensionless": 1.573,
       "residual_kriging_wls_betas": {
         "beta_0_hab": 0.01,
         "beta_1_nat": 0.01,
@@ -711,8 +711,8 @@
     "scaling_mode": "discrete_scanline"
   },
   "centaur_frontier_harmonisation": {
-    "border_pixels": 328,
-    "elapsed_seconds": 25.67,
-    "harmonised_years": 52
+    "border_pixels": 327,
+    "elapsed_seconds": 0.18,
+    "harmonised_years": 0
   }
 }

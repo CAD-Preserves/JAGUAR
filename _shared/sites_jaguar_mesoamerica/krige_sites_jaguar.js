@@ -93,7 +93,11 @@ let { ViscountRuralSuitability } = require(path.resolve(__dirname, "../../../../
      *
      * @returns {Object}
      */
-    static run () {
+    static run (arg0_options) {
+      //Convert from parameters
+      let options = (arg0_options) ? arg0_options : {};
+      let only_years = (Array.isArray(options.only_years) && options.only_years.length > 0) ?
+        options.only_years.map((y) => parseInt(y, 10)).filter(Number.isFinite) : null;
       //Declare local instance variables
       let t0 = Date.now();
       let domain = ViscountMaternKriging.A_loadDomainConfigAndSites(this.CONFIG_REL, { project_root: this.PROJECT_ROOT });
@@ -123,11 +127,17 @@ let { ViscountRuralSuitability } = require(path.resolve(__dirname, "../../../../
         }
       }
 
-      let raster_meta = ViscountHUResidualKriging.generateAllBenchmarkPopulationRasters(surface, { is_polynesia: false });
+      let raster_meta = ViscountHUResidualKriging.generateAllBenchmarkPopulationRasters(surface, {
+        is_polynesia: false,
+        ...(only_years ? { only_years: only_years } : {})
+      });
 
       if (surface.hab_cache && typeof surface.hab_cache.clear === "function") surface.hab_cache.clear();
       let subadmin_meta = { deferred_to_stage_a: true, scaling_mode: "discrete_scanline" };
-      let frontier_meta = JaguarCentaurFrontierHarmoniser.harmoniseAllRasters(surface, { project_root: this.PROJECT_ROOT });
+      let frontier_meta = JaguarCentaurFrontierHarmoniser.harmoniseAllRasters(surface, {
+        project_root: this.PROJECT_ROOT,
+        ...(only_years ? { only_years: only_years } : {})
+      });
       let diag = ViscountMaternKriging.F_exportBenchmarkRastersAndDiagnostics(surface);
 
       //Propagate provenance breakdown, unique domestic site sum & subadmin HGIS audit into kriging_diagnostics.json
@@ -161,7 +171,11 @@ let { ViscountRuralSuitability } = require(path.resolve(__dirname, "../../../../
 }
 
 if (require.main === module) {
-  let res = global.JaguarKrigingRunner.run();
+  let cli_years_arg = process.argv.find(function (arg0_a) { return arg0_a.startsWith("--years="); });
+  let cli_only_years = cli_years_arg ?
+    cli_years_arg.slice(8).split(",").map(function (arg0_x) { return parseInt(arg0_x.trim(), 10); }).filter(Number.isFinite) :
+    null;
+  let res = global.JaguarKrigingRunner.run({ only_years: cli_only_years });
 
   console.log(JSON.stringify({
     elapsed_seconds: res.elapsed_seconds,

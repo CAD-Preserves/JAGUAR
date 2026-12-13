@@ -1,7 +1,7 @@
 {
   "schema_version": "4.0_adm123_attestation",
   "region": "JAGUAR",
-  "updated_at_utc": "2026-12-07T04:24:33Z",
+  "updated_at_utc": "2026-12-12T14:50:30Z",
   "entries": [
     {
       "polity": "Archaic & Early/Middle Formative Mesoamerica and Caribbean",
@@ -94,7 +94,7 @@
       "primary_sources": [
         "Bexar 1824 Mexico",
         "Siete Leyes 1836",
-        "OpenHistoricalMap",
+        "Historical Cartography & Early National Gazetteers",
         "Statoids / Early Republican Censuses"
       ],
       "notes": "Mexican states/departments, Federal Republic of Central America, Haiti, Dominican Republic 1844 provinces, and Caribbean colonies attested."
@@ -121,7 +121,7 @@
       "adm2_status": "ATTESTED",
       "adm3_status": "PARTIAL",
       "primary_sources": [
-        "INEGI & geoBoundaries MEX ADM1/2 + Oaxaca 30 Distritos",
+        "INEGI Censuses & Oaxaca 570 Municipios",
         "US Census PR (1950-1960)",
         "Panama 1950 & Jamaica 1962"
       ],
@@ -133,15 +133,15 @@
       "year_end": 2026,
       "adm1_status": "ATTESTED",
       "adm2_status": "ATTESTED",
-      "adm3_status": "ATTESTED",
+      "adm3_status": "PARTIAL",
       "primary_sources": [
-        "INEGI ITER 1990-2020 & HDX CONAPO 2024",
-        "HDX COD-PS CA/HTI",
+        "INEGI ITER 1990-2020 & CONAPO 2024",
+        "CA/HTI NSO Censuses & Official Estimates",
         "INEC Panama 2023",
         "US Census PR 2010-2024",
         "INSEE 1982-2023"
       ],
-      "notes": "Full ADM1/ADM2/ADM3 across Oaxaca Municipios, Costa Rica 492 Distritos, Panama 628 Corregimientos, Haiti 140 Communes, and El Salvador 262 Distritos (2024+)."
+      "notes": "ADM1/ADM2 across Mexico, Central America, and Caribbean; ADM3 attested for Oaxaca 570 Municipios (1990-2024), Costa Rica Distritos (2021), Panama Corregimientos (2023), and El Salvador Distritos (2024). Haiti ADM3 projections set unenumerated."
     }
   ]
 }

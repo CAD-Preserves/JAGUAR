@@ -157,6 +157,8 @@ let { PNG } = global.pngjs || require("pngjs");
       let files = fs.readdirSync(jag_pop_dir).filter(function (arg0_f) { return /^popc_-?\d+\.png$/.test(arg0_f); });
       let harmonised = 0;
       let kappa2 = 1.0/(this.DEFAULT_SCREENING_LENGTH_PX*this.DEFAULT_SCREENING_LENGTH_PX);
+      let only_set = (Array.isArray(options.only_years) && options.only_years.length > 0) ?
+        new Set(options.only_years.map((y) => parseInt(y, 10)).filter(Number.isFinite)) : null;
 
       for (let f = 0; f < files.length; f++) {
         let m_yr = files[f].match(/^popc_(-?\d+)\.png$/);
@@ -164,6 +166,7 @@ let { PNG } = global.pngjs || require("pngjs");
         if (!m_yr) continue;
         let yr = parseInt(m_yr[1], 10);
 
+        if (only_set && !only_set.has(yr)) continue;
         if (yr >= 1950) continue;
         let cent_file = path.join(cent_pop_dir, files[f]);
 
